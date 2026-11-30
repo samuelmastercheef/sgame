@@ -1,0 +1,25 @@
+// SteamPipe: mô tả 1 lần tải bản build lên Steam.
+// Đổi 480/481/482/483 thành App ID và Depot ID thật (Steamworks > SteamPipe > Depots).
+"AppBuild"
+{
+	"AppID"	"480"
+	"Desc"	"Tram Trung Phieu Luu"
+	"BuildOutput"	"../nhat-ky/"
+	"ContentRoot"	"../ban-xuat/"
+	"SetLive"	""          // để trống: tự bấm Set live trên web sau khi thử
+	"Depots"
+	{
+		"481"	// Windows
+		{
+			"FileMapping"	{ "LocalPath" "windows/*" "DepotPath" "." "recursive" "1" }
+		}
+		"482"	// macOS
+		{
+			"FileMapping"	{ "LocalPath" "macos/*" "DepotPath" "." "recursive" "1" }
+		}
+		"483"	// Linux / Steam Deck
+		{
+			"FileMapping"	{ "LocalPath" "linux/*" "DepotPath" "." "recursive" "1" }
+		}
+	}
+}

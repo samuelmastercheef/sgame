@@ -1,0 +1,16 @@
+{
+  "cau_hoi": "Một câu, kết thúc bằng dấu hỏi",
+  "muc_tieu": "Điều cần đạt",
+  "ngu_canh": "Hai ba câu: đang ở đâu, vì sao phải quyết",
+  "quy_tac": ["Quy tắc đang áp, kèm nguồn (CLAUDE.md, rules, kho chỉ mục)"],
+  "lua_chon": [
+    {"ten": "A", "mo_ta": "…", "xac_suat": 0.7},
+    {"ten": "B", "mo_ta": "…", "xac_suat": 0.3}
+  ],
+  "chon": "A",
+  "do_tin_cay": 0.7,
+  "doi_y_neu": "Điều gì sẽ làm đổi lựa chọn",
+  "co": [],
+  "kiem_chung": "Đo bằng gì, ngưỡng bao nhiêu",
+  "nguoi_ghi": "tên luồng hoặc vai"
+}

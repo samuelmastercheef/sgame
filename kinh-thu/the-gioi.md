@@ -49,7 +49,7 @@ Sơ đồ mặt trống với vị trí từng cõi nằm ở mục Dòng thời
 | Anh hùng thành thần | Heracles lên Olympus | Khương Tử Nha phong thần cho người đã ngã | Gióng bay về trời, Chử Đồng Tử bay lên, Tấm hóa thân: đều nhận sắc phong |
 | Phản diện sau chiến tranh | Titan bị giam dưới đáy đất | Người phe thua vẫn được phong chức | Tam Yêu bị niêm dưới vành trống; yêu hối cải được chức (Thủy Tinh thành thần lũ mùa mang phù sa) |
 
-Giá trị lớn nhất mượn từ Phong Thần là **bảng chức vị còn trống**: nó biến việc thêm anh hùng mới thành một mục tiêu trong truyện, chứ không chỉ là nội dung bán thêm. Giá trị mượn từ Hy Lạp là **các đời nối nhau**: mỗi đời là con của đời trước, nên mọi nhân vật đều có chỗ trong một cây phả hệ.
+Giá trị lớn nhất mượn từ Phong Thần là **bảng chức vị còn trống**: nó biến việc thêm anh hùng mới thành một mục tiêu trong truyện. Giá trị mượn từ Hy Lạp là **các đời nối nhau**: mỗi đời là con của đời trước, nên mọi nhân vật đều có chỗ trong một cây phả hệ.
 
 ### Thần hệ năm đời
 
@@ -357,7 +357,7 @@ Cả vũ trụ chạy theo một cung truyện ba phần, mỗi phần đi ra m�
 - **Tứ Bất Tử.** Sơn Tinh, Gióng, Chử Đồng Tử hiện ra ở mọi phần; Liễu Hạnh nhập đoàn ở Phần III. Đủ bốn vị là điều kiện để đánh trùm cuối.
 - **Ngũ Yêu, năm nỗi sợ của người Việt.** Ngư Tinh là lũ lụt, Mộc Tinh là đói kém và hoang hóa, Hồ Tinh là lừa dối, Bạch Kê Tinh là nỗi oan mất nước, Chằn Tinh là kẻ bắt dân cống nạp. Mỗi kỷ mới chỉ cần hỏi: nỗi sợ nào đang mạnh ở đây. Hồ Tinh có thể thì thầm bên lề các truyện phản bội, nhưng không bao giờ là lý do để xoá lỗi của nhân vật gốc (luật 2).
 
-**Khớp với phim Làng Cổ Tích.** Sitcom chạy ngoài cung truyện (luật 7), nhưng dùng một quy ước: anh hùng mới chỉ dọn về Làng sau khi chương game của họ ra mắt. Mỗi lần thêm tướng là một tập "người mới đến làng", tự nhiên thành quảng cáo cho bản cập nhật. Các cõi cổ tích vành chim Lạc (Sọ Dừa, Cây Khế, cây Nêu) ghé vào bất kỳ phần nào, nên dùng cho sự kiện theo mùa (Tết, Trung thu) mà không phá mạch chính.
+**Khớp với phim Làng Cổ Tích.** Sitcom chạy ngoài cung truyện (luật 7), nhưng dùng một quy ước: anh hùng mới chỉ dọn về Làng sau khi chương game của họ ra mắt. Mỗi lần thêm tướng là một tập "người mới đến làng". Các cõi cổ tích vành chim Lạc (Sọ Dừa, Cây Khế, cây Nêu) ghé vào bất kỳ phần nào, nên dùng cho sự kiện theo mùa (Tết, Trung thu) mà không phá mạch chính.
 
 ## Quy tắc tôn trọng lịch sử và văn hóa
 

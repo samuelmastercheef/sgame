@@ -313,7 +313,7 @@ dt = [
       hop_khung_46="Dùng làm rig điều khiển (IK/FK) cho phim khi diễn tay; xuất game vẫn nướng về 46 xương deform.",
       tep={}, thieu=[]),
  dict(id="dt-ngoai-tripo-autorig", ten="Tripo auto-rig + clip mẫu", loai="gắn xương tự động (dịch vụ)",
-      giay_phep="Theo gói Tripo đang dùng (bản trả phí: dùng thương mại)", nguon="https://www.tripo3d.ai",
+      giay_phep="Theo gói Tripo đang dùng", nguon="https://www.tripo3d.ai",
       trang_thai="de-xuat (tốn credit)",
       hop_khung_46="Ra xương kiểu Mixamo, nhanh cho nhân vật phụ; nhân vật chính vẫn dùng bộ 46 xương.",
       tep={}, thieu=[]),

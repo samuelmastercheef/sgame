@@ -22,6 +22,10 @@ Tệp nặng (mô hình 3D, video, âm thanh, ảnh concept) không nằm trong 
 1. `kinh-thu/the-gioi.md` để nắm luật thế giới.
 2. `chi-muc/ho-so-nhan-vat.json` khi cần màu, giọng, trang phục chuẩn của một nhân vật.
 
+## Bộ công cụ làm game
+
+`studio/` là Đất Cổ Tích Studio: bộ vai, lệnh, quy tắc, hook và script kiểm tra cho Claude Code mà dự án dùng để làm game Godot. Giấy phép MIT. Xem `studio/README.md`.
+
 ## Tham gia
 
 Đọc `DONG-GOP.md`, chép mẫu trong `de-xuat/` và mở pull request.

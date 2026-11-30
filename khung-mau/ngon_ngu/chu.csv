@@ -1,0 +1,23 @@
+keys,vi,en
+TEN_GAME,Khung mẫu Đất Cổ Tích,Đất Cổ Tích Starter
+MAU,Máu,HP
+CAP,Cấp %d,Level %d
+HA,Hạ %d,Kills %d
+LEN_CAP,Lên cấp! Chọn một thẻ,Level up! Pick a card
+TAM_DUNG,Tạm dừng,Paused
+CHOI_TIEP,Chơi tiếp,Resume
+THANG,Giữ được làng!,The village is safe!
+THUA,Gục ngã,Defeated
+CHOI_LAI,Chơi lại,Play again
+THE_SAT_THUONG,Mài giáo,Sharpen spear
+THE_SAT_THUONG_MT,Sát thương +25%,Damage +25%
+THE_HOI_CHIEU,Tay nhanh,Quick hands
+THE_HOI_CHIEU_MT,Đánh nhanh hơn 15%,Attack 15% faster
+THE_TOC,Chân sáo,Light feet
+THE_TOC_MT,Chạy nhanh +12%,Move speed +12%
+THE_MAU,Cơm nắm,Rice ball
+THE_MAU_MT,Máu tối đa +25 và hồi đầy,Max HP +25 and full heal
+THE_HUT,Rổ lớn,Big basket
+THE_HUT_MT,Nhặt thóc xa hơn 40%,Pickup range +40%
+THE_THEM_DAN,Thêm mũi giáo,Extra spear
+THE_THEM_DAN_MT,Mỗi lần đánh thêm một mũi,One more spear per attack
