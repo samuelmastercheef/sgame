@@ -1,0 +1,79 @@
+{
+ "ten": "Preset render chuẩn màu Đất Cổ Tích",
+ "nguon": "mac:xuong-nhan-vat/scripts/mau_render.py",
+ "ban": "ruc",
+ "blender": {
+  "view": "Standard",
+  "key_nang": 4.2,
+  "key_mau": [
+   1.0,
+   0.93,
+   0.82
+  ],
+  "fill_ti_le": 0.25,
+  "fill_mau": [
+   0.82,
+   0.9,
+   1.0
+  ],
+  "rim_mau": [
+   0.8,
+   0.9,
+   1.0
+  ],
+  "moi_truong": 0.15,
+  "nen_tren": [
+   0.62,
+   0.86,
+   0.84
+  ],
+  "nen_duoi": [
+   0.99,
+   0.95,
+   0.88
+  ],
+  "san": [
+   0.96,
+   0.93,
+   0.87
+  ],
+  "bao_hoa": 1.12,
+  "view_thay_the": "AgX + Look Punchy (để so)",
+  "engine": "EEVEE Next",
+  "taa_samples": 48,
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "ghi_chu": "key nắng ấm, fill lạnh = 1/4 key, rim lạnh; môi trường thấp; nền gradient tách khỏi ánh sáng (Light Path)"
+ },
+ "hau_ky": {
+  "bao_hoa": 1.12,
+  "giu_da": "hue 10–45°, bão hòa vừa không tăng",
+  "lenh": "python mau_render.py hauky <thư mục|png> [bao_hoa]"
+ },
+ "ffmpeg": {
+  "tham_so": [
+   "-c:v",
+   "libx264",
+   "-crf",
+   "17",
+   "-preset",
+   "slow",
+   "-pix_fmt",
+   "yuv420p",
+   "-colorspace",
+   "bt709",
+   "-color_primaries",
+   "bt709",
+   "-color_trc",
+   "bt709",
+   "-color_range",
+   "tv"
+  ],
+  "lenh": "python mau_render.py mp4 <k_%04d.png> <ra.mp4> [fps=24]"
+ },
+ "kiem_mau": {
+  "script": "mac:xuong-nhan-vat/scripts/so_mau_concept.py",
+  "nguong": "ΔE vùng ≤5 (vùng lớn ≤3), bão hòa ≥ −8%, tương phản ≥90%, lệch viền ≤2 px"
+ },
+ "cach_dung": "Blender: import mau_render as mr; mr.dung('ruc', do_phan_giai=(1080,1350))  |  nơi khác: đọc preset-render.json"
+}

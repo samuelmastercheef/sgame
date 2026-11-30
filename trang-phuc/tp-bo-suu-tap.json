@@ -1,0 +1,2096 @@
+{
+ "phien_ban": "0.2 (thêm 4 thời + chúa Trịnh, chờ duyệt)",
+ "cap_nhat": "2026-11-28",
+ "thoi_ky": [
+  {
+   "id": "dongson",
+   "ten": "Hùng Vương – Âu Lạc (Đông Sơn)",
+   "nam": "~TK VII TCN – TK I",
+   "mau": [
+    "#7a4a26",
+    "#c8301f",
+    "#2f4b7c",
+    "#d9a441",
+    "#efe3c8"
+   ],
+   "tom_tat": "Hình người trên trống đồng và cán dao găm là bằng chứng chính. Nam đóng khố, cởi trần, có thể xăm mình. Nữ mặc áo ngắn, váy, thắt lưng, đeo khuyên tai to. Lễ hội hoá trang lông chim. Đồ dệt không còn, nên màu là suy luận từ thuốc nhuộm bản địa (chàm, củ nâu, đất son).",
+   "bang_chung": [
+    [
+     "A",
+     "Trống Ngọc Lũ, trống Hoàng Hạ, trống Cổ Loa (Bảo tàng Lịch sử Quốc gia): người đội mũ lông chim cao, mặc váy lông chim, cầm rìu, giáo, khèn, đứng trên thuyền."
+    ],
+    [
+     "A",
+     "Kiếm ngắn cán hình người Núi Nưa (Bảo tàng Thanh Hoá, bảo vật quốc gia): người nữ mặc váy dài có hoa văn, thắt lưng, khuyên tai lớn, tóc búi."
+    ],
+    [
+     "A",
+     "Tượng hai người cõng nhau thổi khèn (Đông Sơn, Thanh Hoá): nam cởi trần, đóng khố, tóc búi."
+    ],
+    [
+     "A",
+     "Khuyên tai đá, khuyên tai bốn mấu, vòng tay đồng, vòng ống đồng có nhạc khai quật ở nhiều di chỉ Đông Sơn."
+    ],
+    [
+     "B",
+     "Lĩnh Nam chích quái (truyện Hồng Bàng): dân xăm mình hình giao long để tránh thuỷ quái. Đây là truyền thuyết, dùng làm lý do cốt truyện, không phải chứng cứ trang phục."
+    ],
+    [
+     "B",
+     "Sử Trung Hoa (Hán thư) tả người Việt 'cắt tóc, xăm mình'. Đây là góc nhìn người ngoài, dùng có chọn lọc."
+    ]
+   ]
+  },
+  {
+   "id": "haibatrung",
+   "ten": "Hai Bà Trưng",
+   "nam": "40 – 43",
+   "mau": [
+    "#7a4a26",
+    "#a8321f",
+    "#2f4b7c",
+    "#d9a441",
+    "#efe3c8"
+   ],
+   "tom_tat": "Chưa có hiện vật trang phục nào gắn thẳng với khởi nghĩa. Người Lạc Việt lúc này vẫn sống trong văn hoá Đông Sơn muộn, nên trang phục dựng tiếp nối Đông Sơn. Giới quan lại Hán áp đặt mũ, dép kiểu Hán lên Giao Chỉ, vì vậy bộ đồ Lạc Việt thuần cũng là lời khẳng định của cuộc khởi nghĩa. Tranh Đông Hồ và tượng đền thờ Hai Bà (mũ phượng, giáp, cưỡi voi) là hình dung dân gian đời sau, chỉ dùng cho bản lễ hội.",
+   "bang_chung": [
+    [
+     "A",
+     "Hiện vật Đông Sơn muộn (thế kỷ I) như trống, thạp, vũ khí: dùng chung chuẩn với thời Hùng Vương – Âu Lạc."
+    ],
+    [
+     "A",
+     "Đèn đồng người quỳ Lạch Trường (Thanh Hoá, khoảng thế kỷ I–II): vành khăn trên trán, vòng tay, thắt lưng, trang sức vai và ngực."
+    ],
+    [
+     "B",
+     "Hậu Hán thư: các thái thú Hán (Tích Quang, Nhâm Diên) đưa mũ, dép và lễ nghi Hán vào Giao Chỉ, Cửu Chân; Mã Viện thu trống đồng."
+    ],
+    [
+     "C",
+     "Voi chiến của Hai Bà: theo truyền thuyết và thần tích, dựng theo luật thú cưỡi của skill nhân vật."
+    ]
+   ]
+  },
+  {
+   "id": "ly",
+   "ten": "Nhà Lý",
+   "nam": "1009 – 1225",
+   "mau": [
+    "#b8862e",
+    "#9c2a1e",
+    "#5f7f6a",
+    "#5a3b28",
+    "#f2e6c9"
+   ],
+   "tom_tat": "Rất ít hình người đồng đại. Có sử liệu về định triều phục năm 1059 (mũ phốc đầu, đi hia) và việc tự dệt gấm thay gấm Tống năm 1040. Tượng Kim Cương chùa Long Đọi cho dáng võ quan. Nam giới Lý – Trần để tóc ngắn hoặc cạo. Áo tứ điên cổ tròn và áo đối khâm được cho là phổ biến thời Lý – Trần.",
+   "bang_chung": [
+    [
+     "B",
+     "Đại Việt sử ký toàn thư, năm 1040: cung nữ đã dệt được gấm vóc, vua cho lấy gấm Tống trong kho may áo ban cho quan. Dấu ấn: gấm tự dệt, không dùng gấm Tống."
+    ],
+    [
+     "B",
+     "Đại Việt sử ký toàn thư, năm 1059: định mũ áo triều phục, quan vào chầu đội mũ phốc đầu, đi hia."
+    ],
+    [
+     "A",
+     "Tượng Hộ pháp và Kim Cương chùa Long Đọi Sơn (Hà Nam): tư liệu về trang phục, hình thể võ quan thời Lý."
+    ],
+    [
+     "A",
+     "Bệ đá chùa Phật Tích, chùa Bà Tấm: tiên nữ đầu người mình chim (kinnari) và nhạc công, mũ nhọn, khăn quàng, dải lụa bay."
+    ],
+    [
+     "A",
+     "Hoa văn chuẩn Lý: rồng Lý thân trơn uốn khúc mềm, lá đề, sóng nước, sen, cúc dây (Hoàng thành Thăng Long, chùa Phật Tích, gốm hoa nâu)."
+    ],
+    [
+     "C",
+     "Trần Quang Đức (Ngàn năm áo mũ) nói không có sử liệu về trang phục hoàng hậu, phi tần Lý – Trần, và không có hiện vật giáp trụ. Mọi bộ hậu phi và giáp Lý trong game là phục dựng."
+    ]
+   ]
+  },
+  {
+   "id": "tran",
+   "ten": "Nhà Trần",
+   "nam": "1225 – 1400",
+   "mau": [
+    "#3a2e2a",
+    "#7a5233",
+    "#a83224",
+    "#c9a24a",
+    "#e9ddc4"
+   ],
+   "tom_tat": "Dấu ấn riêng rõ nhất là trên thân thể: nam để tóc ngắn hoặc cạo, quân thích chữ 'Sát Thát' trên cánh tay (1285), vua Trần có tục xăm rồng ở đùi. Thiền phái Trúc Lâm: áo nâu sồng. Áo tứ điên, đối khâm. Chạm gỗ chùa Thái Lạc cho trang phục nhiều lớp của tiên nữ, nhạc công.",
+   "bang_chung": [
+    [
+     "B",
+     "Đại Việt sử ký toàn thư, năm 1285: quân sĩ thích hai chữ 'Sát Thát' (giết giặc Thát) vào cánh tay."
+    ],
+    [
+     "B",
+     "Đại Việt sử ký toàn thư: các vua Trần đời trước đều xăm hình rồng ở đùi; Trần Anh Tông né tránh việc này."
+    ],
+    [
+     "A",
+     "Tranh 'Trúc Lâm đại sĩ xuất sơn đồ' (vua Trần Nhân Tông và đoàn tùy tùng): nam tóc ngắn hoặc cạo. Niên đại tranh cần kiểm."
+    ],
+    [
+     "A",
+     "Chạm gỗ Thượng điện chùa Thái Lạc (Hưng Yên): tiên nữ kinnari dâng hoa, nhạc công trên mây, trang phục nhiều lớp, dải lụa."
+    ],
+    [
+     "B",
+     "Dư địa chí (Nguyễn Trãi, 1435) dẫn lời Minh Thái Tổ: phong tục Trần không phải của nhà Nguyên."
+    ],
+    [
+     "C",
+     "Trần Phu (sứ Nguyên, 1293), An Nam tức sự: có tả phong tục người Việt (tóc, răng đen, chân đất, màu áo). Chưa đọc được nguyên văn, chưa dùng làm căn cứ."
+    ]
+   ]
+  },
+  {
+   "id": "ho",
+   "ten": "Nhà Hồ",
+   "nam": "1400 – 1407",
+   "mau": [
+    "#3a3530",
+    "#8a2a22",
+    "#6b7a52",
+    "#c9a24a",
+    "#e6dcc6"
+   ],
+   "tom_tat": "Triều đại ngắn, gần như không có hình người đồng đại. Trang phục dựng tiếp nối Trần muộn. Dấu ấn kể được là thành đá Tây Đô và súng thần cơ của Hồ Nguyên Trừng. Sau khi thắng nhà Hồ (1407), quan Minh buộc dân Việt để tóc dài và mặc y phục Hán: đây là mốc cốt truyện quan trọng.",
+   "bang_chung": [
+    [
+     "B",
+     "Lời Hồ Quý Ly gửi sứ Minh: áo mũ triều đình theo chế độ nhà Đường (Wikipedia dẫn, có lẫn tên 'Lê Quý Ly')."
+    ],
+    [
+     "B",
+     "Sau 1407 quan Minh ra lệnh dân để tóc dài, đổi sang y phục Hán."
+    ],
+    [
+     "A",
+     "Thành nhà Hồ (Tây Đô, Thanh Hoá): bối cảnh, không phải trang phục."
+    ],
+    [
+     "C",
+     "Mọi bộ đồ nhà Hồ là phục dựng từ Trần muộn."
+    ]
+   ]
+  },
+  {
+   "id": "leso",
+   "ten": "Lê sơ",
+   "nam": "1428 – 1527",
+   "mau": [
+    "#8e1f1f",
+    "#1f4e79",
+    "#5b3a6e",
+    "#d6a84a",
+    "#f1e7d0"
+   ],
+   "tom_tat": "Triều phục chuẩn hoá theo lễ chế (1437 – 1471). Chiếu năm 1474 của Lê Thánh Tông cấm dân theo y phục, kiểu tóc của nhà Minh, Lào, Chiêm Thành, khuyến khích tục cũ (nhuộm răng đen). Nữ mặc áo giao lĩnh, yếm, váy.",
+   "bang_chung": [
+    [
+     "B",
+     "Đại Việt sử ký toàn thư, chiếu năm 1474: cấm dân theo tiếng nói, kiểu tóc, y phục của người phương Bắc (Minh), Lào, Chiêm Thành."
+    ],
+    [
+     "B",
+     "Dư địa chí (1435): người Việt không nên theo y phục Minh, Chiêm, Lào, Xiêm, Chân Lạp."
+    ],
+    [
+     "B",
+     "Sách 'Dệt nên triều đại' (Vietnam Centre, 2018) hệ thống triều phục 1437 – 1471. Nguồn thứ cấp, nên tìm đọc để chốt màu theo phẩm."
+    ],
+    [
+     "C",
+     "Tượng đá quan hầu ở các lăng Lam Kinh (Thanh Hoá): cần kiểm ảnh thực địa trước khi dùng làm chuẩn."
+    ]
+   ]
+  },
+  {
+   "id": "letrunghung",
+   "ten": "Lê trung hưng – chúa Trịnh",
+   "nam": "1533 – 1789",
+   "mau": [
+    "#a3241c",
+    "#d4a03a",
+    "#2d5a3d",
+    "#2b2420",
+    "#f3e8d2"
+   ],
+   "tom_tat": "Thời có nhiều hình người nhất: tượng hậu Phật, tượng hoàng hậu, chân dung quan lại, chạm khắc đình làng thế kỷ XVII. Vua đội mũ xung thiên, mặc long bào dịp đại lễ. Quan đội mũ cánh chuồn, áo viên lĩnh. Nữ và dân mặc áo giao lĩnh với 'thường' (váy dài), để tóc dài. Đàng Ngoài vẫn mặc váy sau khi Đàng Trong đổi sang quần (1744).",
+   "bang_chung": [
+    [
+     "B",
+     "Lịch triều hiến chương loại chí (Phan Huy Chú): từ Lê trung hưng, dịp trọng đại vua đội mũ xung thiên, mặc long bào."
+    ],
+    [
+     "A",
+     "Tượng Hoàng hậu Trịnh Thị Ngọc Trúc (gỗ mít sơn son thếp vàng, cao 111 cm, Bảo tàng Mỹ thuật Việt Nam): ba lớp áo trong, áo choàng vân kiên ngoài, ngực chạm 'lưỡng long triều phụng', chuỗi hạt dài, mũ nhiều tầng hoa sen và vân lửa có tượng A Di Đà phía trước, tóc búi cao."
+    ],
+    [
+     "A",
+     "Tranh chân dung Nguyễn Quý Đức (Đàng Ngoài), Bùi Thị Giác: mặc áo tràng vạt (giao lĩnh)."
+    ],
+    [
+     "A",
+     "Chạm khắc đình làng thế kỷ XVII (Tây Đằng, Phù Lão, Thổ Hà...): nam đóng khố, búi tóc; nữ yếm, váy. Cần đối chiếu ảnh từng bức trước khi dựng."
+    ],
+    [
+     "A",
+     "Boxer Codex (1595): hình quý tộc Việt cùng vợ."
+    ],
+    [
+     "B",
+     "Lê Quý Đôn (Kiến văn tiểu lục) gọi áo ngũ thân là tiền thân áo dài; năm 1744 Nguyễn Phúc Khoát buộc Đàng Trong mặc quần, áo cài khuy."
+    ]
+   ]
+  },
+  {
+   "id": "tayson",
+   "ten": "Tây Sơn",
+   "nam": "1778 – 1802",
+   "mau": [
+    "#b0281e",
+    "#2b2420",
+    "#c9a24a",
+    "#3f5f8a",
+    "#efe3c8"
+   ],
+   "tom_tat": "Rất ít bằng chứng trang phục. Tây Sơn khởi lên ở Đàng Trong, nơi từ 1744 đã đổi sang quần và áo cài khuy (tiền thân áo ngũ thân), nên dân và quân Tây Sơn mặc quần, áo cài khuy. Chân dung Quang Trung được cho là do hoạ sĩ cung đình Thanh vẽ năm 1790, chưa được xác nhận. Tượng đồng và tranh ở bảo tàng Quang Trung là tác phẩm hiện đại.",
+   "bang_chung": [
+    [
+     "B",
+     "Năm 1744 Nguyễn Phúc Khoát buộc Đàng Trong mặc quần, áo cài khuy phía trước."
+    ],
+    [
+     "A",
+     "Chân dung 'An Nam quốc vương Nguyễn Quang Bình' (Cố Cung Bắc Kinh), Trần Quang Đức công bố; Nguyễn Duy Chính cho là chưa xác nhận được."
+    ],
+    [
+     "A",
+     "Hiện vật Tây Sơn ở Bảo tàng Quang Trung: 21 kiếm sắt, hoả cầu, ấn, tiền. Không có áo, mũ, giáp."
+    ],
+    [
+     "C",
+     "Khăn và áo màu đỏ của quân Tây Sơn: lấy theo truyền thống kể và cờ đỏ, chưa có hiện vật, ghi là phục dựng."
+    ]
+   ]
+  },
+  {
+   "id": "nguyen",
+   "ten": "Nhà Nguyễn",
+   "nam": "1802 – 1945",
+   "mau": [
+    "#d9a521",
+    "#9b2b1e",
+    "#1f3f6e",
+    "#2b2420",
+    "#f1e7d2"
+   ],
+   "tom_tat": "Thời có nhiều hiện vật và ảnh nhất. Vua đội mũ Cửu Long, mặc long bào vàng thêu rồng 5 móng dịp đại triều. Quan mặc bổ phục có bổ tử: văn thêu chim, võ thêu thú. Hoàng hậu thêu phượng. Thời Minh Mạng, áo ngũ thân cổ đứng với quần được áp cho cả nước, váy bị cấm, dù nông thôn Bắc Bộ vẫn mặc váy tới thập niên 1920. Khăn vấn, khăn đóng, nón lá, nón dấu là dấu nhận diện.",
+   "bang_chung": [
+    [
+     "B",
+     "Khâm định Đại Nam hội điển sự lệ (q.78, q.242), qua TS Trần Đức Anh Sơn: mũ Cửu Long, long bào, mũ Bình Thiên, hoàng bào; hoàng hậu thêu phượng."
+    ],
+    [
+     "A",
+     "Bổ tử triều Nguyễn (Bảo tàng Lịch sử Quốc gia, khoảng 50 chiếc): văn hạc, công, diệc, cút; võ kỳ lân, sư tử, hổ, báo, gấu, tê giác."
+    ],
+    [
+     "A",
+     "Album 'Grande Tenue de la Cour d'Annam' (Nguyễn Văn Nhân, 1902, 54 tranh, National Gallery Singapore): vua, quan, lính lễ Nam Giao."
+    ],
+    [
+     "A",
+     "Ảnh chụp thế kỷ XIX – XX và hiện vật áo, mũ, hia ở Bảo tàng Cổ vật Cung đình Huế."
+    ],
+    [
+     "B",
+     "Minh Mạng áp áo ngũ thân và quần, cấm váy."
+    ]
+   ]
+  }
+ ],
+ "bo": [
+  {
+   "id": "tp-dongson-lac-vuong",
+   "thoi_ky": "dongson",
+   "tang_lop": "vua",
+   "ten": "Lạc vương – lễ hội trống đồng",
+   "muc": "A",
+   "phan": {
+    "mu": "Mũ lông chim cao (lông dài xoè hình quạt, gắn vành đồng)",
+    "toc": "Búi tó trong mũ",
+    "ao": "Cởi trần, khoác áo choàng ngắn kết lông vũ trên vai",
+    "duoi": "Váy lông chim ngang gối, có dải buông trước",
+    "dai": "Thắt lưng đồng bản rộng khắc vòng tròn tiếp tuyến",
+    "giay": "Chân trần",
+    "trang_suc": "Khuyên tai đá to, vòng ống đồng có nhạc ở cổ tay, chuỗi hạt",
+    "dau_an": "Xăm giao long ở bắp tay",
+    "dao_cu": "Rìu xéo cán dài (rìu lưỡi xéo Đông Sơn)"
+   },
+   "mau": [
+    "#efe3c8",
+    "#d9a441",
+    "#c8301f",
+    "#7a4a26"
+   ],
+   "hoa_van": "Vòng tròn tiếp tuyến, răng lược, mặt trời 14 tia trên đai",
+   "nguon": [
+    "Trống Ngọc Lũ – hình người lông chim",
+    "Rìu xéo, vòng ống đồng – hiện vật Đông Sơn"
+   ],
+   "chibi": "Mũ lông chim gom thành 5–7 lá dày bản, không làm từng sợi. Mũ cao bằng 0,6 đầu, nghiêng ra sau để không chạm tay khi giơ (góc vai 66°).",
+   "doll": {
+    "mu": "longchim",
+    "toc": "bui",
+    "ao": "tran",
+    "ao2": "choanglong",
+    "duoi": "vaylong",
+    "dai": "dong",
+    "giay": "tran",
+    "tt": [
+     "khuyen",
+     "vong",
+     "chuoi"
+    ],
+    "xam": true,
+    "prop": "riu",
+    "c": [
+     "#efe3c8",
+     "#d9a441",
+     "#c8301f",
+     "#7a4a26"
+    ]
+   }
+  },
+  {
+   "id": "tp-dongson-lac-tuong",
+   "thoi_ky": "dongson",
+   "tang_lop": "vo-tuong",
+   "ten": "Lạc tướng – chiến binh thuyền",
+   "muc": "A/C",
+   "phan": {
+    "mu": "Mũ lông chim thấp (3 lá) hoặc khăn quấn",
+    "toc": "Búi tó",
+    "ao": "Cởi trần, tấm che ngực tròn bằng đồng (C)",
+    "duoi": "Khố vải chàm, vạt trước dài có răng cưa",
+    "dai": "Dây lưng vải đỏ",
+    "giay": "Chân trần",
+    "trang_suc": "Vòng tay đồng",
+    "dau_an": "Xăm hoa văn chữ S ở ngực, tay",
+    "dao_cu": "Giáo đồng lưỡi búp đa + khiên"
+   },
+   "mau": [
+    "#2f4b7c",
+    "#c8301f",
+    "#d9a441",
+    "#7a4a26"
+   ],
+   "hoa_van": "Răng cưa ở mép khố, xoắn chữ S trên khiên",
+   "nguon": [
+    "Chiến binh trên thuyền – trống Ngọc Lũ, Hoàng Hạ",
+    "Giáo, khiên: hình khắc trống đồng",
+    "Tấm che ngực: suy luận, cần kiểm hiện vật"
+   ],
+   "chibi": "Tấm che ngực là đĩa đồng dày, tròn, gắn xương ngực. Khố là khối mềm, vạt trước treo xương phụ để lắc khi chạy.",
+   "doll": {
+    "mu": "longchimngan",
+    "toc": "bui",
+    "ao": "tran",
+    "duoi": "kho",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [
+     "vong",
+     "hotam"
+    ],
+    "xam": true,
+    "prop": "giao",
+    "c": [
+     "#2f4b7c",
+     "#c8301f",
+     "#d9a441",
+     "#7a4a26"
+    ]
+   }
+  },
+  {
+   "id": "tp-dongson-dan-nam",
+   "thoi_ky": "dongson",
+   "tang_lop": "dan",
+   "ten": "Trai làng Lạc Việt",
+   "muc": "A",
+   "phan": {
+    "mu": "Không mũ",
+    "toc": "Búi tó sau gáy hoặc cắt ngắn ngang vai",
+    "ao": "Cởi trần",
+    "duoi": "Khố nâu",
+    "dai": "Dây lưng thắt nút",
+    "giay": "Chân trần",
+    "trang_suc": "Vòng tay đá",
+    "dau_an": "Xăm giản lược (tuỳ nhân vật)",
+    "dao_cu": "Khèn, mái chèo, cuốc"
+   },
+   "mau": [
+    "#7a4a26",
+    "#efe3c8",
+    "#a0703a"
+   ],
+   "hoa_van": "Ít hoa văn, chỉ một dải răng lược ở khố",
+   "nguon": [
+    "Tượng hai người cõng nhau thổi khèn",
+    "Hình người giã gạo trên trống Ngọc Lũ"
+   ],
+   "chibi": "Bộ nền cho dân làng, đổi màu khố bằng kênh mặt nạ 1.",
+   "doll": {
+    "mu": "",
+    "toc": "bui",
+    "ao": "tran",
+    "duoi": "kho",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [
+     "vong"
+    ],
+    "xam": false,
+    "prop": "khen",
+    "c": [
+     "#7a4a26",
+     "#efe3c8",
+     "#a0703a",
+     "#5a3b28"
+    ]
+   }
+  },
+  {
+   "id": "tp-dongson-nu",
+   "thoi_ky": "dongson",
+   "tang_lop": "nu",
+   "ten": "Thiếu nữ Lạc Việt (theo cán kiếm Núi Nưa)",
+   "muc": "A",
+   "phan": {
+    "mu": "Không mũ, hoặc dải vải quấn trán",
+    "toc": "Búi cao hoặc tóc tết vấn quanh đầu",
+    "ao": "Áo ngắn cổ tròn, tay ngắn, ôm thân",
+    "duoi": "Váy dài đến cổ chân, hoa văn dải ngang",
+    "dai": "Thắt lưng có dải buông dài phía trước",
+    "giay": "Chân trần",
+    "trang_suc": "Khuyên tai to hình vành khăn, vòng tay nhiều chiếc",
+    "dau_an": "Không",
+    "dao_cu": "Khèn hoặc chày giã gạo"
+   },
+   "mau": [
+    "#c8301f",
+    "#2f4b7c",
+    "#d9a441",
+    "#efe3c8"
+   ],
+   "hoa_van": "Váy chia 3 dải: răng lược, vòng tròn chấm giữa, chữ S",
+   "nguon": [
+    "Kiếm ngắn cán hình người Núi Nưa (BT Thanh Hoá)",
+    "Khuyên tai đá Đông Sơn"
+   ],
+   "chibi": "Khuyên tai phóng to 1,5 lần để đọc được ở cỡ game. Dải buông thắt lưng dùng 2 xương lò xo.",
+   "doll": {
+    "mu": "",
+    "toc": "bui",
+    "ao": "aongan",
+    "duoi": "vay",
+    "dai": "daibuong",
+    "giay": "tran",
+    "tt": [
+     "khuyen",
+     "vong"
+    ],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#c8301f",
+     "#2f4b7c",
+     "#d9a441",
+     "#efe3c8"
+    ]
+   }
+  },
+  {
+   "id": "tp-ly-quan-van",
+   "thoi_ky": "ly",
+   "tang_lop": "quan",
+   "ten": "Quan văn thời Lý (lệ 1059)",
+   "muc": "B/C",
+   "phan": {
+    "mu": "Mũ phốc đầu (thân tròn, hai cánh ngắn ở sau)",
+    "toc": "Tóc ngắn bên trong mũ",
+    "ao": "Áo tứ điên cổ tròn dài qua gối, tay vừa",
+    "duoi": "Quần trong (ẩn)",
+    "dai": "Đai lưng bản cứng",
+    "giay": "Hia (ủng) đen",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Thẻ hốt"
+   },
+   "mau": [
+    "#9c2a1e",
+    "#b8862e",
+    "#2b2420"
+   ],
+   "hoa_van": "Gấm tự dệt: cúc dây, sóng nước ở viền áo",
+   "nguon": [
+    "ĐVSKTT 1059 – phốc đầu, hia",
+    "ĐVSKTT 1040 – gấm tự dệt"
+   ],
+   "chibi": "Cánh mũ ngắn, tròn đầu, không kéo dài ngang như mũ quan Tống trong phim Trung Quốc.",
+   "doll": {
+    "mu": "phocdau",
+    "toc": "ngan",
+    "ao": "tudien",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "c": [
+     "#9c2a1e",
+     "#b8862e",
+     "#2b2420",
+     "#5a3b28"
+    ]
+   }
+  },
+  {
+   "id": "tp-ly-vo-tuong",
+   "thoi_ky": "ly",
+   "tang_lop": "vo-tuong",
+   "ten": "Võ tướng Lý (theo Kim Cương Long Đọi)",
+   "muc": "A/C",
+   "phan": {
+    "mu": "Mũ trụ thấp, vành tròn",
+    "toc": "Tóc ngắn",
+    "ao": "Áo giáp vai tròn chồng lớp trên áo ngắn",
+    "duoi": "Váy giáp ngắn trên quần bó ống",
+    "dai": "Đai to có khoá mặt thú",
+    "giay": "Ủng ngắn",
+    "trang_suc": "Dải lụa choàng vai bay ra sau",
+    "dau_an": "Không",
+    "dao_cu": "Đao hoặc giáo"
+   },
+   "mau": [
+    "#5f7f6a",
+    "#b8862e",
+    "#9c2a1e",
+    "#5a3b28"
+   ],
+   "hoa_van": "Lá đề và rồng Lý trên tấm hộ tâm",
+   "nguon": [
+    "Tượng Kim Cương chùa Long Đọi Sơn",
+    "Lưu ý: không có hiện vật giáp – chi tiết giáp là phục dựng"
+   ],
+   "chibi": "Vai giáp là 2 khối bầu dục dày, gắn xương vai cứng. Dải lụa dùng cloth sim cho phim, xương lò xo cho game.",
+   "doll": {
+    "mu": "mutru",
+    "toc": "ngan",
+    "ao": "giap",
+    "duoi": "quan",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [
+     "dailua"
+    ],
+    "xam": false,
+    "prop": "giao",
+    "c": [
+     "#5f7f6a",
+     "#b8862e",
+     "#9c2a1e",
+     "#5a3b28"
+    ]
+   }
+  },
+  {
+   "id": "tp-ly-dan",
+   "thoi_ky": "ly",
+   "tang_lop": "dan",
+   "ten": "Dân Thăng Long thời Lý",
+   "muc": "C",
+   "phan": {
+    "mu": "Nón lá hoặc đầu trần",
+    "toc": "Nam tóc ngắn",
+    "ao": "Áo tứ điên ngắn ngang hông",
+    "duoi": "Khố hoặc quần ngắn",
+    "dai": "Dây lưng vải",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Đòn gánh, thúng"
+   },
+   "mau": [
+    "#5a3b28",
+    "#d8c29a",
+    "#5f7f6a"
+   ],
+   "hoa_van": "Vải trơn, nâu hoặc chàm",
+   "nguon": [
+    "Suy luận từ áo tứ điên Lý – Trần và tục tóc ngắn"
+   ],
+   "chibi": "Bộ dân nền, dùng chung thân với dân Trần.",
+   "doll": {
+    "mu": "",
+    "toc": "ngan",
+    "ao": "tudienngan",
+    "duoi": "kho",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#5a3b28",
+     "#d8c29a",
+     "#5f7f6a",
+     "#2b2420"
+    ]
+   }
+  },
+  {
+   "id": "tp-ly-tien-nu",
+   "thoi_ky": "ly",
+   "tang_lop": "nu",
+   "ten": "Tiên nữ nhạc công (bệ đá Phật Tích)",
+   "muc": "A",
+   "phan": {
+    "mu": "Mũ nhọn hình búp, có vành hoa",
+    "toc": "Búi trong mũ",
+    "ao": "Áo ôm, khăn quàng vắt vai",
+    "duoi": "Váy dài xếp nếp",
+    "dai": "Dải lụa thắt eo, buông dài",
+    "giay": "Chân trần",
+    "trang_suc": "Vòng cổ, vòng tay, khuyên tai",
+    "dau_an": "Không",
+    "dao_cu": "Đàn, sáo, phách"
+   },
+   "mau": [
+    "#f2e6c9",
+    "#b8862e",
+    "#5f7f6a",
+    "#9c2a1e"
+   ],
+   "hoa_van": "Lá đề, sen, mây cuộn",
+   "nguon": [
+    "Bệ đá chùa Phật Tích, chùa Bà Tấm (thời Lý)"
+   ],
+   "chibi": "Hợp cho nhân vật tiên, thần nữ. Dải lụa là dấu nhận diện, giữ dày bản.",
+   "doll": {
+    "mu": "bupnhon",
+    "toc": "bui",
+    "ao": "aongan",
+    "duoi": "vaydai",
+    "dai": "daibuong",
+    "giay": "tran",
+    "tt": [
+     "khuyen",
+     "vong",
+     "dailua"
+    ],
+    "xam": false,
+    "prop": "sao",
+    "c": [
+     "#f2e6c9",
+     "#b8862e",
+     "#5f7f6a",
+     "#9c2a1e"
+    ]
+   }
+  },
+  {
+   "id": "tp-tran-truc-lam",
+   "thoi_ky": "tran",
+   "tang_lop": "vua",
+   "ten": "Thượng hoàng Trúc Lâm",
+   "muc": "A",
+   "phan": {
+    "mu": "Không mũ",
+    "toc": "Cạo trọc hoặc tóc rất ngắn",
+    "ao": "Áo tràng nâu sồng tay rộng vừa, khoác cà sa chéo vai",
+    "duoi": "Quần trong (ẩn)",
+    "dai": "Dây thắt mảnh",
+    "giay": "Dép cỏ",
+    "trang_suc": "Tràng hạt",
+    "dau_an": "Không",
+    "dao_cu": "Gậy trúc"
+   },
+   "mau": [
+    "#7a5233",
+    "#c9a24a",
+    "#3a2e2a"
+   ],
+   "hoa_van": "Không hoa văn, nếp vải to",
+   "nguon": [
+    "Tranh Trúc Lâm đại sĩ xuất sơn đồ",
+    "Thiền phái Trúc Lâm Yên Tử"
+   ],
+   "chibi": "Bộ hợp cho vua Trần lúc tu, nhà sư, ẩn sĩ. Đầu cạo dùng mặt nạ tóc tắt.",
+   "doll": {
+    "mu": "",
+    "toc": "cao",
+    "ao": "trang",
+    "duoi": "",
+    "dai": "manh",
+    "giay": "dep",
+    "tt": [
+     "chuoi"
+    ],
+    "xam": false,
+    "prop": "gay",
+    "c": [
+     "#7a5233",
+     "#c9a24a",
+     "#3a2e2a",
+     "#e9ddc4"
+    ]
+   }
+  },
+  {
+   "id": "tp-tran-sat-that",
+   "thoi_ky": "tran",
+   "tang_lop": "vo-tuong",
+   "ten": "Quân Sát Thát (1285)",
+   "muc": "B",
+   "phan": {
+    "mu": "Nón chóp (C) hoặc đầu trần",
+    "toc": "Tóc ngắn",
+    "ao": "Áo ngắn cộc tay hoặc cởi trần",
+    "duoi": "Khố hoặc quần ngắn",
+    "dai": "Dây lưng đỏ",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Hai chữ 'Sát Thát' thích trên cánh tay",
+    "dao_cu": "Giáo, khiên mây"
+   },
+   "mau": [
+    "#3a2e2a",
+    "#a83224",
+    "#7a5233"
+   ],
+   "hoa_van": "Không, dấu nhận diện là chữ xăm",
+   "nguon": [
+    "ĐVSKTT năm 1285 – thích chữ Sát Thát"
+   ],
+   "chibi": "Chữ xăm in decal nét sắc trên bắp tay, đủ lớn để đọc trong cận cảnh phim.",
+   "doll": {
+    "mu": "non",
+    "toc": "ngan",
+    "ao": "tran",
+    "duoi": "kho",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": "chu",
+    "prop": "giao",
+    "c": [
+     "#3a2e2a",
+     "#a83224",
+     "#7a5233",
+     "#c9a24a"
+    ]
+   }
+  },
+  {
+   "id": "tp-tran-quan-van",
+   "thoi_ky": "tran",
+   "tang_lop": "quan",
+   "ten": "Quan văn thời Trần",
+   "muc": "C",
+   "phan": {
+    "mu": "Mũ phốc đầu cánh ngắn",
+    "toc": "Tóc ngắn",
+    "ao": "Áo tứ điên dài, ngoài khoác áo đối khâm",
+    "duoi": "Ẩn",
+    "dai": "Đai bản cứng",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Thẻ hốt, quạt"
+   },
+   "mau": [
+    "#3a2e2a",
+    "#c9a24a",
+    "#a83224"
+   ],
+   "hoa_van": "Rồng Trần (thân mập, có sừng) hoặc cúc dây ở viền",
+   "nguon": [
+    "Áo tứ điên, đối khâm Lý – Trần (tài liệu thứ cấp)",
+    "Không có hiện vật mũ quan Trần – phục dựng"
+   ],
+   "chibi": "Phân biệt với Lý bằng áo khoác đối khâm và hoa văn rồng Trần.",
+   "doll": {
+    "mu": "phocdau",
+    "toc": "ngan",
+    "ao": "doikham",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "c": [
+     "#3a2e2a",
+     "#c9a24a",
+     "#a83224",
+     "#7a5233"
+    ]
+   }
+  },
+  {
+   "id": "tp-tran-nu",
+   "thoi_ky": "tran",
+   "tang_lop": "nu",
+   "ten": "Thiếu nữ thời Trần",
+   "muc": "C",
+   "phan": {
+    "mu": "Khăn vấn",
+    "toc": "Tóc dài vấn trong khăn",
+    "ao": "Yếm trong, áo đối khâm dài ngoài",
+    "duoi": "Váy dài",
+    "dai": "Dải thắt lưng màu",
+    "giay": "Dép",
+    "trang_suc": "Khuyên tai",
+    "dau_an": "Răng đen",
+    "dao_cu": "Cơi trầu"
+   },
+   "mau": [
+    "#a83224",
+    "#e9ddc4",
+    "#7a5233",
+    "#c9a24a"
+   ],
+   "hoa_van": "Sen, cúc trên viền áo",
+   "nguon": [
+    "Chạm gỗ chùa Thái Lạc (trang phục nhiều lớp)",
+    "Phục dựng, chưa có hình người nữ đồng đại rõ"
+   ],
+   "chibi": "Yếm nhìn thấy ở cổ áo đối khâm hở – dấu hiệu Việt rõ, giữ màu tương phản.",
+   "doll": {
+    "mu": "khanvan",
+    "toc": "dai",
+    "ao": "doikhamnu",
+    "duoi": "vaydai",
+    "dai": "daibuong",
+    "giay": "dep",
+    "tt": [
+     "khuyen"
+    ],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#a83224",
+     "#e9ddc4",
+     "#7a5233",
+     "#c9a24a"
+    ]
+   }
+  },
+  {
+   "id": "tp-leso-quan-van",
+   "thoi_ky": "leso",
+   "tang_lop": "quan",
+   "ten": "Quan văn Lê sơ (Hồng Đức)",
+   "muc": "B/C",
+   "phan": {
+    "mu": "Mũ ô sa thân tròn, hai cánh nhỏ",
+    "toc": "Búi gọn trong mũ",
+    "ao": "Áo viên lĩnh dài, tay rộng vừa, ô bổ tử trước ngực",
+    "duoi": "Ẩn",
+    "dai": "Đai cứng gắn tấm trang trí",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Thẻ hốt"
+   },
+   "mau": [
+    "#8e1f1f",
+    "#1f4e79",
+    "#5b3a6e",
+    "#d6a84a"
+   ],
+   "hoa_van": "Bổ tử theo phẩm (văn: chim, võ: thú), rồng Lê sơ, mây hình khánh",
+   "nguon": [
+    "Triều phục 1437–1471 (Dệt nên triều đại)",
+    "Chiếu 1474 cấm y phục phương Bắc"
+   ],
+   "chibi": "Màu áo theo phẩm làm 3 biến thể bằng kênh màu 1 (đỏ, lam, tím). Màu chính xác theo phẩm cần chốt khi đọc tài liệu.",
+   "doll": {
+    "mu": "osa",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "botu": true,
+    "c": [
+     "#8e1f1f",
+     "#d6a84a",
+     "#2b2420",
+     "#1f4e79"
+    ]
+   }
+  },
+  {
+   "id": "tp-leso-vo-tuong",
+   "thoi_ky": "leso",
+   "tang_lop": "vo-tuong",
+   "ten": "Nghĩa quân Lam Sơn",
+   "muc": "C",
+   "phan": {
+    "mu": "Nón chóp hoặc khăn đầu rìu",
+    "toc": "Búi",
+    "ao": "Áo ngắn cổ chéo, giáp da trước ngực",
+    "duoi": "Quần xắn gối",
+    "dai": "Dây lưng vải",
+    "giay": "Chân trần hoặc dép",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Giáo, gươm"
+   },
+   "mau": [
+    "#1f4e79",
+    "#7a4a26",
+    "#8e1f1f"
+   ],
+   "hoa_van": "Không",
+   "nguon": [
+    "Không có hiện vật giáp Lam Sơn – phục dựng"
+   ],
+   "chibi": "Dùng cho Lê Lợi lúc khởi nghĩa (gươm Thuận Thiên ở đạo cụ).",
+   "doll": {
+    "mu": "non",
+    "toc": "bui",
+    "ao": "giaolinhngan",
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "guom",
+    "c": [
+     "#1f4e79",
+     "#7a4a26",
+     "#8e1f1f",
+     "#d6a84a"
+    ]
+   }
+  },
+  {
+   "id": "tp-leso-nu",
+   "thoi_ky": "leso",
+   "tang_lop": "nu",
+   "ten": "Phụ nữ Lê sơ",
+   "muc": "B/C",
+   "phan": {
+    "mu": "Khăn vấn",
+    "toc": "Tóc dài vấn khăn",
+    "ao": "Yếm trong, áo giao lĩnh dài",
+    "duoi": "Váy dài",
+    "dai": "Dải thắt lưng",
+    "giay": "Dép",
+    "trang_suc": "Khuyên tai",
+    "dau_an": "Răng đen",
+    "dao_cu": "Cơi trầu, quạt"
+   },
+   "mau": [
+    "#5b3a6e",
+    "#f1e7d0",
+    "#8e1f1f"
+   ],
+   "hoa_van": "Mây hình khánh nhỏ ở viền",
+   "nguon": [
+    "Chiếu 1474: giữ y phục và tục Việt"
+   ],
+   "chibi": "Cổ giao lĩnh vạt chéo lộ yếm, váy xoè nhẹ hình chuông.",
+   "doll": {
+    "mu": "khanvan",
+    "toc": "dai",
+    "ao": "giaolinh",
+    "duoi": "vaydai",
+    "dai": "daibuong",
+    "giay": "dep",
+    "tt": [
+     "khuyen"
+    ],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#5b3a6e",
+     "#f1e7d0",
+     "#8e1f1f",
+     "#d6a84a"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-vua",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "vua",
+   "ten": "Vua Lê – đại lễ",
+   "muc": "B",
+   "phan": {
+    "mu": "Mũ xung thiên (hai cánh dựng đứng phía sau)",
+    "toc": "Búi trong mũ",
+    "ao": "Long bào viên lĩnh, rồng trước ngực",
+    "duoi": "Ẩn",
+    "dai": "Đai ngọc",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Hốt"
+   },
+   "mau": [
+    "#d4a03a",
+    "#a3241c",
+    "#2b2420"
+   ],
+   "hoa_van": "Rồng Lê trung hưng, mây, sóng nước ở gấu",
+   "nguon": [
+    "Lịch triều hiến chương loại chí – mũ xung thiên, long bào"
+   ],
+   "chibi": "Cánh mũ xung thiên dày, ngắn, dựng thẳng; không làm cánh dài mảnh.",
+   "doll": {
+    "mu": "xungthien",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "ngoc",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "rong": true,
+    "c": [
+     "#d4a03a",
+     "#a3241c",
+     "#2b2420",
+     "#2d5a3d"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-quan",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "quan",
+   "ten": "Quan Lê – Trịnh (mũ cánh chuồn)",
+   "muc": "A",
+   "phan": {
+    "mu": "Mũ cánh chuồn (phốc đầu kiểu Việt, cánh bầu dục như cánh chuồn chuồn)",
+    "toc": "Tóc dài búi",
+    "ao": "Áo viên lĩnh hoặc tràng vạt, bổ tử",
+    "duoi": "Ẩn",
+    "dai": "Đai",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Hốt"
+   },
+   "mau": [
+    "#2d5a3d",
+    "#a3241c",
+    "#d4a03a",
+    "#2b2420"
+   ],
+   "hoa_van": "Bổ tử, cúc dây",
+   "nguon": [
+    "Chân dung Nguyễn Quý Đức",
+    "Tượng quan hầu ở đình, chùa thế kỷ XVII"
+   ],
+   "chibi": "Cánh chuồn bầu dục, gắn xương đầu cứng, phóng to 1,3 lần cho dễ đọc.",
+   "doll": {
+    "mu": "canhchuon",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "botu": true,
+    "c": [
+     "#2d5a3d",
+     "#d4a03a",
+     "#2b2420",
+     "#a3241c"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-hoang-hau",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "nu",
+   "ten": "Hoàng hậu (theo tượng Trịnh Thị Ngọc Trúc)",
+   "muc": "A",
+   "phan": {
+    "mu": "Mũ nhiều tầng: vành xoắn, vành sen nổi, vành sen và vân lửa chạm thủng, tượng A Di Đà phía trước",
+    "toc": "Búi cao, tấm che tóc, dải tóc sau lưng",
+    "ao": "Ba lớp áo trong, áo choàng vân kiên ngoài, ngực 'lưỡng long triều phụng'",
+    "duoi": "Váy dài nhiều lớp đính châu",
+    "dai": "Dải thắt",
+    "giay": "Ẩn",
+    "trang_suc": "Chuỗi hạt dài đến đùi, hai dải mũ vắt trước vai",
+    "dau_an": "Răng đen",
+    "dao_cu": "Không"
+   },
+   "mau": [
+    "#d4a03a",
+    "#a3241c",
+    "#2d5a3d",
+    "#f3e8d2"
+   ],
+   "hoa_van": "Lưỡng long triều phụng, sen, vân lửa",
+   "nguon": [
+    "Tượng Trịnh Thị Ngọc Trúc – BT Mỹ thuật Việt Nam"
+   ],
+   "chibi": "Giảm còn 2 tầng mũ cho game, giữ đủ 3 tầng cho phim. Áo vân kiên là cổ áo bốn cánh mây, khối dày.",
+   "doll": {
+    "mu": "mienhau",
+    "toc": "bui",
+    "ao": "vankien",
+    "duoi": "vaydai",
+    "dai": "daibuong",
+    "giay": "",
+    "tt": [
+     "chuoi"
+    ],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#d4a03a",
+     "#a3241c",
+     "#2d5a3d",
+     "#f3e8d2"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-dan-nam",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "dan",
+   "ten": "Trai làng hội đình (TK XVII)",
+   "muc": "A",
+   "phan": {
+    "mu": "Khăn đầu rìu hoặc đầu trần",
+    "toc": "Tóc dài búi tó",
+    "ao": "Cởi trần hoặc áo cánh ngắn",
+    "duoi": "Khố",
+    "dai": "Dây lưng vải",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Đàn, vò rượu"
+   },
+   "mau": [
+    "#7a4a26",
+    "#efe3c8",
+    "#2b2420"
+   ],
+   "hoa_van": "Không",
+   "nguon": [
+    "Chạm khắc đình Tây Đằng, Phù Lão, Thổ Hà (cần đối chiếu ảnh)"
+   ],
+   "chibi": "Bộ dân nền thời Lê, ráp nhanh bằng đổi màu.",
+   "doll": {
+    "mu": "",
+    "toc": "bui",
+    "ao": "tran",
+    "duoi": "kho",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#7a4a26",
+     "#efe3c8",
+     "#2b2420",
+     "#a3241c"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-nu",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "nu",
+   "ten": "Thôn nữ Đàng Ngoài",
+   "muc": "A",
+   "phan": {
+    "mu": "Khăn vấn hoặc khăn mỏ quạ",
+    "toc": "Tóc dài vấn",
+    "ao": "Yếm, áo giao lĩnh (tràng vạt) ngoài",
+    "duoi": "'Thường' – váy dài đen",
+    "dai": "Dải thắt lưng màu hồng hoặc lục, buông trước",
+    "giay": "Chân trần hoặc dép",
+    "trang_suc": "Khuyên tai",
+    "dau_an": "Răng đen",
+    "dao_cu": "Quạt, nón quai thao"
+   },
+   "mau": [
+    "#2b2420",
+    "#a3241c",
+    "#2d5a3d",
+    "#f3e8d2"
+   ],
+   "hoa_van": "Vải trơn, dải lưng tạo điểm màu",
+   "nguon": [
+    "Chạm khắc đình TK XVII",
+    "Tranh chân dung Bùi Thị Giác (áo tràng vạt)"
+   ],
+   "chibi": "Váy đen + dải lưng màu là bóng dáng Đàng Ngoài, phân biệt rõ với áo dài thời Nguyễn.",
+   "doll": {
+    "mu": "khanvan",
+    "toc": "dai",
+    "ao": "giaolinh",
+    "duoi": "vaydai",
+    "dai": "daibuong",
+    "giay": "tran",
+    "tt": [
+     "khuyen"
+    ],
+    "xam": false,
+    "prop": "quat",
+    "c": [
+     "#a3241c",
+     "#f3e8d2",
+     "#2b2420",
+     "#2d5a3d"
+    ]
+   }
+  },
+  {
+   "id": "tp-haibatrung-trung-vuong",
+   "thoi_ky": "haibatrung",
+   "tang_lop": "vua",
+   "ten": "Trưng Vương ra trận",
+   "muc": "A/C",
+   "phan": {
+    "mu": "Vành khăn đồng trên trán, cắm 3 lông chim",
+    "toc": "Búi cao",
+    "ao": "Áo ngắn cổ tròn ôm thân, tấm che ngực đồng (C)",
+    "duoi": "Váy dài quấn, dải hoa văn trống đồng",
+    "dai": "Thắt lưng đồng bản rộng, dải buông",
+    "giay": "Chân trần",
+    "trang_suc": "Khuyên tai to, vòng tay đồng",
+    "dau_an": "Không",
+    "dao_cu": "Rìu xéo hoặc giáo; cưỡi voi (bản hợp nhất)"
+   },
+   "mau": [
+    "#a8321f",
+    "#d9a441",
+    "#2f4b7c",
+    "#efe3c8"
+   ],
+   "hoa_van": "Vòng tròn tiếp tuyến, chim Lạc nhỏ trên tấm che ngực",
+   "nguon": [
+    "Tiếp nối chuẩn Đông Sơn (cán kiếm Núi Nưa, trống đồng)",
+    "Đèn Lạch Trường – vành khăn",
+    "Voi: theo thần tích"
+   ],
+   "chibi": "Hai Bà là hai nhân vật: cùng bộ, đổi màu chủ đạo (đỏ và chàm). Làm theo mục thú cưỡi: ảnh hợp nhất người + voi.",
+   "doll": {
+    "mu": "longchimngan",
+    "toc": "bui",
+    "ao": "aongan",
+    "duoi": "vaydai",
+    "dai": "daibuong",
+    "giay": "tran",
+    "tt": [
+     "khuyen",
+     "vong",
+     "hotam"
+    ],
+    "xam": false,
+    "prop": "riu",
+    "c": [
+     "#a8321f",
+     "#2f4b7c",
+     "#d9a441",
+     "#efe3c8"
+    ]
+   }
+  },
+  {
+   "id": "tp-haibatrung-nu-tuong",
+   "thoi_ky": "haibatrung",
+   "tang_lop": "vo-tuong",
+   "ten": "Nữ tướng Lạc Việt (Lê Chân, Thánh Thiên...)",
+   "muc": "C",
+   "phan": {
+    "mu": "Khăn quấn đầu có dải buông sau",
+    "toc": "Tóc tết vấn",
+    "ao": "Áo ngắn, tấm che ngực",
+    "duoi": "Váy ngang bắp chân, dễ chạy",
+    "dai": "Dây lưng vải đỏ",
+    "giay": "Chân trần",
+    "trang_suc": "Vòng tay",
+    "dau_an": "Không",
+    "dao_cu": "Giáo, khiên, nỏ"
+   },
+   "mau": [
+    "#2f4b7c",
+    "#a8321f",
+    "#7a4a26",
+    "#d9a441"
+   ],
+   "hoa_van": "Răng cưa ở gấu váy",
+   "nguon": [
+    "Phục dựng từ chuẩn Đông Sơn"
+   ],
+   "chibi": "Váy ngắn hơn bộ Trưng Vương để phân vai; mỗi nữ tướng đổi màu khăn.",
+   "doll": {
+    "mu": "khanvan",
+    "mucol": "#a8321f",
+    "toc": "dai",
+    "ao": "aongan",
+    "duoi": "vay",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [
+     "vong",
+     "hotam"
+    ],
+    "xam": false,
+    "prop": "giao",
+    "c": [
+     "#2f4b7c",
+     "#a8321f",
+     "#7a4a26",
+     "#d9a441"
+    ]
+   }
+  },
+  {
+   "id": "tp-haibatrung-dan-binh",
+   "thoi_ky": "haibatrung",
+   "tang_lop": "dan",
+   "ten": "Nghĩa binh Mê Linh",
+   "muc": "A/C",
+   "phan": {
+    "mu": "Đầu trần hoặc dải vải trán",
+    "toc": "Búi tó",
+    "ao": "Cởi trần",
+    "duoi": "Khố chàm",
+    "dai": "Dây lưng",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Xăm hoa văn",
+    "dao_cu": "Giáo tre, rìu"
+   },
+   "mau": [
+    "#2f4b7c",
+    "#7a4a26",
+    "#efe3c8"
+   ],
+   "hoa_van": "Răng lược ở khố",
+   "nguon": [
+    "Chiến binh trên trống đồng"
+   ],
+   "chibi": "Dùng chung thân với trai làng Đông Sơn, đổi đạo cụ.",
+   "doll": {
+    "mu": "",
+    "toc": "bui",
+    "ao": "tran",
+    "duoi": "kho",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": true,
+    "prop": "giao",
+    "c": [
+     "#2f4b7c",
+     "#a8321f",
+     "#7a4a26",
+     "#efe3c8"
+    ]
+   }
+  },
+  {
+   "id": "tp-ho-quan",
+   "thoi_ky": "ho",
+   "tang_lop": "quan",
+   "ten": "Quan nhà Hồ",
+   "muc": "C",
+   "phan": {
+    "mu": "Mũ phốc đầu cánh ngắn",
+    "toc": "Tóc ngắn",
+    "ao": "Áo tứ điên dài, cổ tròn",
+    "duoi": "Ẩn",
+    "dai": "Đai cứng",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Cuộn tiền giấy Thông bảo hội sao (đạo cụ kể chuyện)"
+   },
+   "mau": [
+    "#3a3530",
+    "#8a2a22",
+    "#c9a24a"
+   ],
+   "hoa_van": "Cúc dây",
+   "nguon": [
+    "Phục dựng từ Trần muộn; lời Hồ Quý Ly về áo mũ"
+   ],
+   "chibi": "Giống quan Trần nhưng màu xám đá (gợi thành Tây Đô) để phân biệt triều.",
+   "doll": {
+    "mu": "phocdau",
+    "toc": "ngan",
+    "ao": "tudien",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "c": [
+     "#3a3530",
+     "#c9a24a",
+     "#8a2a22",
+     "#6b7a52"
+    ]
+   }
+  },
+  {
+   "id": "tp-ho-linh-than-co",
+   "thoi_ky": "ho",
+   "tang_lop": "vo-tuong",
+   "ten": "Lính súng thần cơ Tây Đô",
+   "muc": "C",
+   "phan": {
+    "mu": "Nón chóp",
+    "toc": "Tóc ngắn",
+    "ao": "Áo ngắn cổ chéo",
+    "duoi": "Quần ngắn",
+    "dai": "Dây lưng vải",
+    "giay": "Chân trần",
+    "trang_suc": "Túi thuốc súng đeo hông",
+    "dau_an": "Không",
+    "dao_cu": "Súng thần cơ cầm tay (đạo cụ)"
+   },
+   "mau": [
+    "#6b7a52",
+    "#3a3530",
+    "#8a2a22"
+   ],
+   "hoa_van": "Không",
+   "nguon": [
+    "Phục dựng; súng thần cơ Hồ Nguyên Trừng (sử liệu)"
+   ],
+   "chibi": "Súng là ống đồng ngắn mập, không làm chi tiết cơ khí mảnh.",
+   "doll": {
+    "mu": "non",
+    "toc": "ngan",
+    "ao": "giaolinhngan",
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "guom",
+    "c": [
+     "#6b7a52",
+     "#c9a24a",
+     "#3a3530",
+     "#8a2a22"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-chua-trinh",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "vua",
+   "ten": "Chúa Trịnh – phủ Liêu",
+   "muc": "B/C",
+   "phan": {
+    "mu": "Mũ cánh chuồn lớn, viền vàng (C)",
+    "toc": "Tóc dài búi",
+    "ao": "Áo bào viên lĩnh đỏ, ngực thêu rồng nhỏ hơn rồng vua",
+    "duoi": "Ẩn",
+    "dai": "Đai ngọc",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Ngồi võng điều, lọng che (theo tranh Samuel Baron)"
+   },
+   "mau": [
+    "#a3241c",
+    "#d4a03a",
+    "#2b2420",
+    "#2d5a3d"
+   ],
+   "hoa_van": "Rồng Lê trung hưng, mây",
+   "nguon": [
+    "Tranh 'The court of the Chova or General of Tonqueen' (Samuel Baron 1684–85, Royal Society MS/828): chúa ngồi võng",
+    "Chi tiết mũ, màu cần xem trực tiếp tranh để chốt"
+   ],
+   "chibi": "Phân biệt với vua Lê: vua mũ xung thiên áo vàng, chúa mũ cánh chuồn áo đỏ, uy quyền thể hiện bằng võng và lọng.",
+   "doll": {
+    "mu": "canhchuon",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "ngoc",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "rong": true,
+    "c": [
+     "#a3241c",
+     "#d4a03a",
+     "#2b2420",
+     "#2d5a3d"
+    ]
+   }
+  },
+  {
+   "id": "tp-letrunghung-kieu-binh",
+   "thoi_ky": "letrunghung",
+   "tang_lop": "vo-tuong",
+   "ten": "Kiêu binh phủ chúa",
+   "muc": "C",
+   "phan": {
+    "mu": "Nón dấu chóp nhọn",
+    "toc": "Tóc dài búi",
+    "ao": "Áo chẽn ngắn có nẹp",
+    "duoi": "Quần xắn",
+    "dai": "Đai vải đỏ",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Giáo, khiên"
+   },
+   "mau": [
+    "#2d5a3d",
+    "#a3241c",
+    "#2b2420"
+   ],
+   "hoa_van": "Không",
+   "nguon": [
+    "Phục dựng; cần đối chiếu tranh Baron"
+   ],
+   "chibi": "Bộ lính nền Đàng Ngoài, đổi màu áo theo cơ đội.",
+   "doll": {
+    "mu": "non",
+    "toc": "bui",
+    "ao": "nguthanngan",
+    "nep": true,
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "giao",
+    "c": [
+     "#2d5a3d",
+     "#a3241c",
+     "#2b2420",
+     "#d4a03a"
+    ]
+   }
+  },
+  {
+   "id": "tp-tayson-quang-trung",
+   "thoi_ky": "tayson",
+   "tang_lop": "vua",
+   "ten": "Quang Trung ra Bắc (1789)",
+   "muc": "C",
+   "phan": {
+    "mu": "Khăn vấn đỏ",
+    "toc": "Tóc dài búi",
+    "ao": "Áo cài khuy dài đỏ sẫm, ngoài khoác giáp ngực",
+    "duoi": "Quần dài",
+    "dai": "Đai vải vàng",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Gươm, cưỡi voi hoặc ngựa (bản hợp nhất)"
+   },
+   "mau": [
+    "#b0281e",
+    "#c9a24a",
+    "#2b2420",
+    "#3f5f8a"
+   ],
+   "hoa_van": "Rồng giản lược trên giáp",
+   "nguon": [
+    "Luật Đàng Trong 1744 (quần, áo cài khuy)",
+    "Chân dung 1790 chưa xác nhận",
+    "Màu đỏ: truyền thống kể"
+   ],
+   "chibi": "Không làm theo tượng đồng hiện đại. Giữ khăn đỏ là dấu nhận diện.",
+   "doll": {
+    "mu": "khanvan",
+    "mucol": "#b0281e",
+    "toc": "bui",
+    "ao": "nguthan",
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "hia",
+    "tt": [
+     "hotam"
+    ],
+    "xam": false,
+    "prop": "guom",
+    "c": [
+     "#b0281e",
+     "#c9a24a",
+     "#2b2420",
+     "#3f5f8a"
+    ]
+   }
+  },
+  {
+   "id": "tp-tayson-quan",
+   "thoi_ky": "tayson",
+   "tang_lop": "dan",
+   "ten": "Quân Tây Sơn",
+   "muc": "C",
+   "phan": {
+    "mu": "Khăn đỏ quấn đầu",
+    "toc": "Tóc dài búi",
+    "ao": "Áo ngắn cài khuy, tay bó",
+    "duoi": "Quần xắn gối",
+    "dai": "Dây lưng vải",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Giáo, khiên mây, hoả cầu"
+   },
+   "mau": [
+    "#b0281e",
+    "#2b2420",
+    "#efe3c8"
+   ],
+   "hoa_van": "Không",
+   "nguon": [
+    "Phục dựng; hoả cầu Tây Sơn (Bảo tàng Quang Trung)"
+   ],
+   "chibi": "Áo đen + khăn đỏ đọc rõ từ xa trong cảnh đông quân.",
+   "doll": {
+    "mu": "khanvan",
+    "mucol": "#b0281e",
+    "toc": "bui",
+    "ao": "nguthanngan",
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "giao",
+    "c": [
+     "#2b2420",
+     "#b0281e",
+     "#efe3c8",
+     "#c9a24a"
+    ]
+   }
+  },
+  {
+   "id": "tp-tayson-bui-thi-xuan",
+   "thoi_ky": "tayson",
+   "tang_lop": "nu",
+   "ten": "Nữ tướng Bùi Thị Xuân",
+   "muc": "C",
+   "phan": {
+    "mu": "Khăn vấn đỏ, dải buông sau",
+    "toc": "Tóc dài vấn",
+    "ao": "Áo cài khuy dài, giáp ngực",
+    "duoi": "Quần dài",
+    "dai": "Đai vải",
+    "giay": "Hia",
+    "trang_suc": "Khuyên tai",
+    "dau_an": "Răng đen",
+    "dao_cu": "Song kiếm; cưỡi voi"
+   },
+   "mau": [
+    "#3f5f8a",
+    "#b0281e",
+    "#c9a24a"
+   ],
+   "hoa_van": "Không",
+   "nguon": [
+    "Phục dựng theo luật Đàng Trong 1744"
+   ],
+   "chibi": "Đổi màu chủ đạo sang chàm để tách khỏi Quang Trung khi đứng cạnh.",
+   "doll": {
+    "mu": "khanvan",
+    "mucol": "#b0281e",
+    "toc": "dai",
+    "ao": "nguthan",
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "hia",
+    "tt": [
+     "khuyen",
+     "hotam"
+    ],
+    "xam": false,
+    "prop": "guom",
+    "c": [
+     "#3f5f8a",
+     "#c9a24a",
+     "#b0281e",
+     "#efe3c8"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-vua",
+   "thoi_ky": "nguyen",
+   "tang_lop": "vua",
+   "ten": "Vua Nguyễn – đại triều",
+   "muc": "A/B",
+   "phan": {
+    "mu": "Mũ Cửu Long (9 rồng vàng)",
+    "toc": "Búi trong mũ",
+    "ao": "Long bào vàng thêu rồng 5 móng",
+    "duoi": "Quần (ẩn)",
+    "dai": "Đai ngọc",
+    "giay": "Hài thêu rồng",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Hốt"
+   },
+   "mau": [
+    "#d9a521",
+    "#9b2b1e",
+    "#1f3f6e"
+   ],
+   "hoa_van": "Rồng 5 móng, mây, sóng nước gấu áo",
+   "nguon": [
+    "Đại Nam hội điển sự lệ",
+    "Hiện vật Bảo tàng Cổ vật Cung đình Huế"
+   ],
+   "chibi": "Mũ Cửu Long gom thành 3 khối rồng lớn cho game, đủ 9 cho phim.",
+   "doll": {
+    "mu": "cuulong",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "ngoc",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "rong": true,
+    "c": [
+     "#d9a521",
+     "#9b2b1e",
+     "#2b2420",
+     "#1f3f6e"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-quan-van",
+   "thoi_ky": "nguyen",
+   "tang_lop": "quan",
+   "ten": "Quan văn triều Nguyễn",
+   "muc": "A",
+   "phan": {
+    "mu": "Mũ cánh chuồn (khung kim loại, lông đuôi ngựa)",
+    "toc": "Búi trong khăn",
+    "ao": "Bổ phục có bổ tử chim (hạc, công, diệc, cút theo phẩm)",
+    "duoi": "Quần trắng",
+    "dai": "Đai",
+    "giay": "Hia hoặc giày hài",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Hốt"
+   },
+   "mau": [
+    "#1f3f6e",
+    "#9b2b1e",
+    "#d9a521"
+   ],
+   "hoa_van": "Bổ tử chim, mây",
+   "nguon": [
+    "Bổ tử triều Nguyễn – BT Lịch sử Quốc gia",
+    "Album 1902 của Nguyễn Văn Nhân"
+   ],
+   "chibi": "Đổi chim trên bổ tử và màu áo bằng kênh 1, 2 để ra 9 phẩm.",
+   "doll": {
+    "mu": "canhchuon",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "hot",
+    "botu": true,
+    "c": [
+     "#1f3f6e",
+     "#d9a521",
+     "#2b2420",
+     "#9b2b1e"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-quan-vo",
+   "thoi_ky": "nguyen",
+   "tang_lop": "vo-tuong",
+   "ten": "Quan võ triều Nguyễn",
+   "muc": "A",
+   "phan": {
+    "mu": "Mũ võ quan",
+    "toc": "Búi",
+    "ao": "Bổ phục có bổ tử thú (kỳ lân, sư tử, hổ, báo, gấu, tê giác)",
+    "duoi": "Quần",
+    "dai": "Đai",
+    "giay": "Hia",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Gươm"
+   },
+   "mau": [
+    "#9b2b1e",
+    "#d9a521",
+    "#2b2420"
+   ],
+   "hoa_van": "Bổ tử thú",
+   "nguon": [
+    "Bổ tử triều Nguyễn – BT Lịch sử Quốc gia"
+   ],
+   "chibi": "Dùng chung lưới áo với quan văn, khác bổ tử và mũ.",
+   "doll": {
+    "mu": "osa",
+    "toc": "bui",
+    "ao": "vienlinh",
+    "duoi": "",
+    "dai": "cung",
+    "giay": "hia",
+    "tt": [],
+    "xam": false,
+    "prop": "guom",
+    "botu": true,
+    "c": [
+     "#9b2b1e",
+     "#d9a521",
+     "#2b2420",
+     "#1f3f6e"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-hoang-hau",
+   "thoi_ky": "nguyen",
+   "tang_lop": "nu",
+   "ten": "Hoàng hậu triều Nguyễn",
+   "muc": "A/B",
+   "phan": {
+    "mu": "Mũ phượng (9 phượng vàng)",
+    "toc": "Búi trong mũ",
+    "ao": "Áo nhật bình (cổ vuông bản rộng chạy xuống trước), thêu phượng",
+    "duoi": "Quần (ẩn)",
+    "dai": "Ẩn",
+    "giay": "Hài thêu",
+    "trang_suc": "Chuỗi ngọc",
+    "dau_an": "Răng đen",
+    "dao_cu": "Quạt"
+   },
+   "mau": [
+    "#d9a521",
+    "#9b2b1e",
+    "#1f3f6e",
+    "#f1e7d2"
+   ],
+   "hoa_van": "Phượng 3 dải đuôi, hoa",
+   "nguon": [
+    "Đại Nam hội điển sự lệ (qua Trần Đức Anh Sơn)",
+    "Áo nhật bình – hiện vật Huế"
+   ],
+   "chibi": "Dải cổ nhật bình là khối dày bản, màu tương phản; phượng in decal.",
+   "doll": {
+    "mu": "mienhau",
+    "toc": "bui",
+    "ao": "nhatbinh",
+    "duoi": "",
+    "dai": "",
+    "giay": "",
+    "tt": [
+     "chuoi"
+    ],
+    "xam": false,
+    "prop": "quat",
+    "c": [
+     "#9b2b1e",
+     "#d9a521",
+     "#1f3f6e",
+     "#f1e7d2"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-linh",
+   "thoi_ky": "nguyen",
+   "tang_lop": "vo-tuong",
+   "ten": "Lính lệ, thị vệ",
+   "muc": "A",
+   "phan": {
+    "mu": "Nón dấu chóp nhọn có chóp đồng",
+    "toc": "Búi",
+    "ao": "Áo nẹp (áo ngắn có nẹp màu)",
+    "duoi": "Quần",
+    "dai": "Đai vải quấn",
+    "giay": "Chân trần",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Giáo, roi song"
+   },
+   "mau": [
+    "#9b2b1e",
+    "#d9a521",
+    "#2b2420"
+   ],
+   "hoa_van": "Chữ 'Binh' hoặc 'Dũng' trên ngực (decal)",
+   "nguon": [
+    "Ảnh chụp thế kỷ XIX",
+    "Album 1902"
+   ],
+   "chibi": "Nón dấu là dấu nhận diện, giữ chóp nhọn dày.",
+   "doll": {
+    "mu": "non",
+    "toc": "bui",
+    "ao": "nguthanngan",
+    "nep": true,
+    "duoi": "quan",
+    "dai": "vai",
+    "giay": "tran",
+    "tt": [],
+    "xam": false,
+    "prop": "giao",
+    "c": [
+     "#9b2b1e",
+     "#d9a521",
+     "#2b2420",
+     "#f1e7d2"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-dan-nam",
+   "thoi_ky": "nguyen",
+   "tang_lop": "dan",
+   "ten": "Thầy đồ, dân nam",
+   "muc": "A",
+   "phan": {
+    "mu": "Khăn đóng (khăn xếp)",
+    "toc": "Búi trong khăn",
+    "ao": "Áo ngũ thân the đen cổ đứng",
+    "duoi": "Quần trắng",
+    "dai": "Không",
+    "giay": "Guốc mộc hoặc giày Gia Định",
+    "trang_suc": "Không",
+    "dau_an": "Răng đen",
+    "dao_cu": "Bút lông, ô"
+   },
+   "mau": [
+    "#2b2420",
+    "#f1e7d2",
+    "#9b2b1e"
+   ],
+   "hoa_van": "Vải trơn",
+   "nguon": [
+    "Ảnh chụp cuối thế kỷ XIX",
+    "Minh Mạng áp áo ngũ thân, quần"
+   ],
+   "chibi": "Áo ngũ thân dài qua gối, cúc đơn bên phải.",
+   "doll": {
+    "mu": "khanvan",
+    "toc": "bui",
+    "ao": "nguthan",
+    "duoi": "quan",
+    "dai": "",
+    "giay": "dep",
+    "tt": [],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#2b2420",
+     "#9b2b1e",
+     "#f1e7d2",
+     "#d9a521"
+    ]
+   }
+  },
+  {
+   "id": "tp-nguyen-dan-nu",
+   "thoi_ky": "nguyen",
+   "tang_lop": "nu",
+   "ten": "Thôn nữ đội nón lá",
+   "muc": "A",
+   "phan": {
+    "mu": "Nón lá (hoặc khăn vấn)",
+    "toc": "Tóc dài vấn",
+    "ao": "Áo ngũ thân nâu hoặc chàm",
+    "duoi": "Quần đen",
+    "dai": "Không",
+    "giay": "Chân trần hoặc guốc",
+    "trang_suc": "Khuyên tai",
+    "dau_an": "Răng đen",
+    "dao_cu": "Đòn gánh, thúng"
+   },
+   "mau": [
+    "#7a4a26",
+    "#2b2420",
+    "#efe3c8"
+   ],
+   "hoa_van": "Vải trơn",
+   "nguon": [
+    "Ảnh chụp thế kỷ XIX – XX"
+   ],
+   "chibi": "Bộ nền phụ nữ thời Nguyễn; vùng Bắc Bộ có thể giữ váy theo ghi chép.",
+   "doll": {
+    "mu": "non",
+    "toc": "dai",
+    "ao": "nguthan",
+    "duoi": "quan",
+    "dai": "",
+    "giay": "tran",
+    "tt": [
+     "khuyen"
+    ],
+    "xam": false,
+    "prop": "",
+    "c": [
+     "#7a4a26",
+     "#9b2b1e",
+     "#2b2420",
+     "#efe3c8"
+    ]
+   }
+  }
+ ],
+ "tranh": [
+  "Mũ miện tua ngọc kiểu Minh, long bào kiểu Thanh, đuôi sam: sai mọi thời Việt.",
+  "Nam giới Lý – Trần búi tóc dài cài trâm kiểu cổ trang Trung Quốc: sai, Lý – Trần tóc ngắn hoặc cạo.",
+  "Mũ quan cánh dài thẳng ngang (kiểu Tống trong phim): dùng cánh ngắn tròn (Lý) hoặc cánh chuồn bầu dục (Lê).",
+  "Tay áo rộng quét đất cho mọi tầng lớp: dân Việt mặc tay hẹp, áo ngắn, đóng khố, chân trần.",
+  "Rồng 5 móng vảy dày kiểu Minh – Thanh cho thời Lý: dùng rồng Lý thân trơn uốn khúc.",
+  "Áo dài năm thân và quần cho thời trước 1744: chưa có, nữ mặc yếm, váy, áo giao lĩnh.",
+  "Áo cổ đứng cài khuy kiểu Nguyễn cho Đông Sơn đến Lê trung hưng.",
+  "Giáp lá kim loại kiểu Nhật, Hàn hoặc giáp vảy Trung Hoa cho Lý – Trần: không có hiện vật, chỉ phục dựng mềm và ghi rõ.",
+  "Mặc áo ngũ thân, quần, khăn vấn kiểu Nguyễn cho Đàng Ngoài thế kỷ XVII hoặc cho Đông Sơn – Trần.",
+  "Dựng Hai Bà Trưng mặc giáp, mũ phượng kiểu tranh dân gian ở bản chính; bản đó chỉ dùng cho lễ hội."
+ ]
+}
