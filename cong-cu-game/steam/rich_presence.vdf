@@ -1,0 +1,25 @@
+"lang"
+{
+	"vietnamese"
+	{
+		"tokens"
+		{
+			"#TrangThai_Sanh"	"Đang ở sảnh làng"
+			"#TrangThai_Chuong"	"Đang đánh màn %chuong%-%man%"
+			"#TrangThai_VoTan"	"Đang trụ ở Hội Trăm Trứng"
+			"#TrangThai_Mini"	"Đang chơi Hội Làng"
+			"#TrangThai_BanDo"	"Đang dạo di tích"
+		}
+	}
+	"english"
+	{
+		"tokens"
+		{
+			"#TrangThai_Sanh"	"In the village"
+			"#TrangThai_Chuong"	"Fighting in stage %chuong%-%man%"
+			"#TrangThai_VoTan"	"Holding out in Endless mode"
+			"#TrangThai_Mini"	"Playing village mini games"
+			"#TrangThai_BanDo"	"Exploring heritage sites"
+		}
+	}
+}

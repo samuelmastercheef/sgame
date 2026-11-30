@@ -1,0 +1,47 @@
+# Đất Cổ Tích Studio: một nơi cấu hình duy nhất. Script và lệnh đọc từ đây.
+phien_ban_studio: 0.1.0
+
+game:
+  ten: "Trăm Trứng Phiêu Lưu"
+  ten_tieng_anh: "Trăm Trứng: The Hundred Eggs"
+  thu_muc: game/tram-trung
+  engine: Godot
+  phien_ban_engine: "4.7.2"
+  do_tuoi: "13+"
+
+moc:
+  cong_1: "2027-03-31"     # 6 tướng chơi được
+  cong_2: "2027-06-30"
+  phat_hanh: "2027-09-15"  # Trung thu 2027
+
+cong:                      # tiêu chí từng cổng; đổi tiêu chí là đổi phạm vi: hỏi người dùng
+  cong_1:
+    tuong_choi_duoc: 6     # số tướng bot chơi hết một màn, 0 lỗi script
+    man_thu: "1-1"
+    het_sau_giay: 50
+
+kiem_tra:
+  man_bot: "1-1"           # màn bot chơi thử
+  toc_bot: 4
+  het_sau_giay: 80
+  anh_toi_thieu: 4
+  fps_toi_thieu: 30        # chỉ chấm trên máy có GPU; trên máy dựng hình bằng CPU ghi CHƯA ĐÁNH GIÁ
+  tep_lon_nhat_mb: 50
+
+quyet_dinh:
+  tu_lam_tu: 0.80          # độ tin cậy từ mức này và đảo ngược được: tự làm
+  lam_va_danh_dau_tu: 0.50 # từ mức này tới dưới tu_lam_tu: làm, nhưng nêu rõ trong báo cáo
+                           # dưới mức này: hỏi người dùng
+  luon_hoi_nguoi:          # bất kể độ tin cậy
+    - khong_dao_nguoc_duoc
+    - tieu_tien_hoac_credit
+    - doi_pham_vi_v1
+    - doi_luat_the_gioi
+    - day_ban_ra_ngoai
+
+model:
+  thiet_ke: opus
+  code_kho: opus
+  kiem_thu: fable          # hết thì haiku
+  soat: fable
+  trang_thai: haiku
