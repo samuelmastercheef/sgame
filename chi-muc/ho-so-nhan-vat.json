@@ -1,0 +1,1166 @@
+{
+ "ten": "Hồ sơ nhân vật Đất Cổ Tích",
+ "cap_nhat": "2026-11-30",
+ "so_nhan_vat": 27,
+ "ghi_chu": "Sinh tự động; muốn sửa thì sửa nguồn (hero_data.gd, cau-hinh, chi-muc) rồi chạy lại.",
+ "nhan_vat": [
+  {
+   "id": "nv-anh-hung-giong",
+   "ten": "Thánh Gióng",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Hỏa",
+   "vai": "Chiến binh tuyến đầu",
+   "don_co_ban": "giao",
+   "noi_tai": {
+    "ten": "Bát Cơm Làng",
+    "mo_ta": "Mỗi 15 hạt thóc nhặt được: Gióng to thêm và +2% sát thương (tối đa +40%)."
+   },
+   "ky_nang": [
+    "Ánh Mắt",
+    "Vác Tre",
+    "Phun Lửa"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "ngoai_hinh": {
+    "gioi": "tre",
+    "dang": "tre_con",
+    "ti_le": {
+     "dau": 1.04
+    },
+    "mat": {
+     "may": "day",
+     "mat": "tron_to",
+     "mui": "nut",
+     "mieng_nghi": "cuoi_nhe",
+     "dau_mat": [
+      "ma_hong"
+     ],
+     "thong_so": {
+      "khoang_mat": 0.0,
+      "cao_mat": 0.0,
+      "co_mat": 1.0,
+      "nghieng_may": -6,
+      "cao_mieng": 0.0
+     }
+    },
+    "toc": {
+     "truoc": "mai_ngan",
+     "sau": "ngan",
+     "bui": "bui_cao"
+    },
+    "trang_phuc": {
+     "ao_trong": "ao_coc",
+     "duoi": {
+      "id": "kho",
+      "hoa_van": "rang_cua"
+     },
+     "that_lung": "dai_dong",
+     "giap": "giap_nguc",
+     "giay": "dep"
+    },
+    "phu_kien": [
+     "khan_quang",
+     "vong_tay"
+    ],
+    "dao_cu": {
+     "tay_phai": "dui_trong",
+     "lung": "giao"
+    },
+    "hoa_van": "vong_tron_tiep_tuyen",
+    "mau": {
+     "da": "#f3c8a0",
+     "toc": "#3d2618",
+     "mat": "#6b4424",
+     "chinh": "#c8301f",
+     "phu": "#e0ae3a",
+     "nhan": "#7b4a22"
+    }
+   },
+   "prompt_concept": "Giong, little Vietnamese hero boy standing alone, gold bronze helmet with red feather plume, red and gold Dong Son armor, red scarf, holding a golden spear firmly, no animal, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-giong",
+    "giong_cit": "Hải Đăng",
+    "toc_do": "0.9",
+    "trang_thai": "chinh-thuc"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/giong-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/giong/giong-tre-goc.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/giong-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/giong.webp",
+   "luat": [
+    "Vũ khí = cây tre đằng ngà dài, không phải gậy sắt",
+    "Thú cưỡi: 2 bản (có ngựa / không ngựa), chung bộ xương"
+   ],
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Ngựa sắt: chưa tách người/ngựa thành bộ xương chung",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-son-tinh",
+   "ten": "Sơn Tinh",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Thổ",
+   "vai": "Xây thành, chịu đòn",
+   "don_co_ban": "gay",
+   "noi_tai": {
+    "ten": "Nước Dâng Núi Cao",
+    "mo_ta": "Càng bị vây càng vững: mỗi quái quanh mình giảm 4% sát thương phải chịu (tối đa 40%)."
+   },
+   "ky_nang": [
+    "Bốc Đồi",
+    "Dời Non",
+    "Núi Cao Ngăn Lũ"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Son Tinh, mountain god boy, green robe with jade and gold trim, gold headband with small mountain ornament, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-son-tinh",
+    "giong_cit": "Quốc Tuấn",
+    "toc_do": "0.95",
+    "trang_thai": "chinh-thuc (theo Shorts)"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/son-tinh-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/son-tinh/son-tinh.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/son-tinh-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/sontinh.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-an-duong-vuong",
+   "ten": "An Dương Vương",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Kim",
+   "vai": "Tháp bắn",
+   "don_co_ban": "no",
+   "noi_tai": {
+    "ten": "Loa Thành",
+    "mo_ta": "Mỗi 12 giây dựng 1 tháp nỏ tự bắn tại chỗ đứng, tối đa 3 tháp."
+   },
+   "ky_nang": [
+    "Tên Đồng",
+    "Xoắn Vòng Thành",
+    "Nỏ Liên Châu"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "An Duong Vuong, young king, gold winged helmet, gold armor with red cape, holding a bronze crossbow firmly, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-an-duong-vuong",
+    "giong_cit": "Minh Đức",
+    "toc_do": "0.9",
+    "trang_thai": "chinh-thuc (theo Shorts)"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/an-duong-vuong-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/an-duong-vuong/an-duong-vuong-mau-v3.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/an-duong-vuong-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/adv.webp",
+   "luat": [
+    "Vũ khí = nỏ liên châu (nhiều mũi, lẫy vuốt Kim Quy)"
+   ],
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-thach-sanh",
+   "ten": "Thạch Sanh",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Kim",
+   "vai": "Săn trùm",
+   "don_co_ban": "riu",
+   "noi_tai": {
+    "ten": "Sức Thần",
+    "mo_ta": "Quái càng nhiều máu càng đau: tới +50% sát thương lên quái khỏe và trùm."
+   },
+   "ky_nang": [
+    "Rìu Bổ Củi",
+    "Cung Tên Vàng",
+    "Tiếng Đàn Thần"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Thach Sanh, brave woodcutter boy, gold helmet with red feathers, brown and red tunic, holding a golden axe firmly, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-thach-sanh",
+    "giong_cit": "Xuân Vĩnh",
+    "toc_do": "0.95",
+    "trang_thai": "chinh-thuc (theo Shorts)"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/thach-sanh-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/thach-sanh/thach-sanh.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/thach-sanh-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/thachsanh.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-au-co",
+   "ten": "Âu Cơ",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Mộc",
+   "vai": "Triệu hồi",
+   "don_co_ban": "phep",
+   "noi_tai": {
+    "ten": "Bọc Trăm Trứng",
+    "mo_ta": "Mỗi 10 giây nở 1 con nhỏ đánh cùng, tối đa 5 con."
+   },
+   "ky_nang": [
+    "Tiếng Hạc",
+    "Lên Núi Xuống Biển",
+    "Lời Mẹ Tiên"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Au Co, fairy mother girl, gold crown, large golden bird wings, green leaf dress, holding a pink egg, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-au-co",
+    "giong_cit": "Ngọc Linh",
+    "toc_do": "0.9",
+    "trang_thai": "chinh-thuc"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/au-co-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/au-co/au-co-mau-v3.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/au-co-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/auco.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-coc",
+   "ten": "Cóc",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Thủy",
+   "vai": "Gọi bạn, gọi mưa",
+   "don_co_ban": "phep",
+   "noi_tai": {
+    "ten": "Cậu Ông Trời",
+    "mo_ta": "Mỗi quái hạ có 12% gọi sét đánh xuống một quái gần đó."
+   },
+   "ky_nang": [
+    "Đánh Trống",
+    "Mai Phục",
+    "Nghiến Răng Gọi Mưa"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "ngoai_hinh": {
+    "gioi": "tre",
+    "mat": {
+     "mat": "tron_to",
+     "mieng_nghi": "nhech",
+     "thong_so": {
+      "co_mat": 1.0
+     }
+    },
+    "phu_kien": [],
+    "dao_cu": {},
+    "hoa_van": "cham_tron",
+    "mau": {
+     "da": "#7d8a3c",
+     "toc": "#3b3a1c",
+     "mat": "#d9a520",
+     "chinh": "#5d6b2a",
+     "phu": "#d8cf8a",
+     "nhan": "#4a3a1c"
+    }
+   },
+   "prompt_concept": "Coc, cute green toad hero, wide straw hat, green and gold tunic, big friendly toad face, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-coc",
+    "giong_cit": "Adam (miền Nam)",
+    "toc_do": "1.1",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/coc-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/coc/coc-mau-v2.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/coc-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/coc.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-tam",
+   "ten": "Tấm",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Thủy",
+   "vai": "Hồi phục",
+   "don_co_ban": "phep",
+   "noi_tai": {
+    "ten": "Hóa Thân",
+    "mo_ta": "Hồi 1 máu mỗi giây. Một lần mỗi trận: khi gục thì hóa chim vàng anh 4 giây rồi sống lại với nửa máu."
+   },
+   "ky_nang": [
+    "Chim Vàng Anh",
+    "Bống Bống",
+    "Quả Thị"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "ngoai_hinh": {
+    "gioi": "nu",
+    "dang": "gay",
+    "ti_le": {
+     "dau": 1.08
+    },
+    "mat": {
+     "may": "manh",
+     "mat": "long_lanh",
+     "mui": "cham",
+     "mieng_nghi": "cuoi_nhe",
+     "dau_mat": [
+      "ma_hong"
+     ],
+     "thong_so": {
+      "khoang_mat": 0.0,
+      "cao_mat": -0.2,
+      "co_mat": 1.05,
+      "nghieng_may": 6,
+      "cao_mieng": 0.0
+     }
+    },
+    "toc": {
+     "truoc": "mai_chia",
+     "sau": "dai_thang",
+     "bui": "khong"
+    },
+    "trang_phuc": {
+     "ao_trong": {
+      "id": "yem",
+      "mau": [
+       "#d9534f"
+      ]
+     },
+     "ao_ngoai": {
+      "id": "tu_than",
+      "mau": [
+       "chinh",
+       null,
+       "phu"
+      ]
+     },
+     "duoi": {
+      "id": "vay_dai",
+      "mau": [
+       "nhan",
+       null,
+       "nhan"
+      ]
+     },
+     "that_lung": {
+      "id": "dai_vai",
+      "mau": [
+       "phu"
+      ]
+     },
+     "giay": "chan_tran"
+    },
+    "phu_kien": [
+     "khuyen_tai",
+     "vong_tay"
+    ],
+    "dao_cu": {
+     "tay_trai": "gio_tre"
+    },
+    "hoa_van": "sen",
+    "mau": {
+     "da": "#f2cba6",
+     "toc": "#1a1210",
+     "mat": "#3a2618",
+     "chinh": "#7a5536",
+     "phu": "#3f8f5f",
+     "nhan": "#2a2220"
+    }
+   },
+   "prompt_concept": "Tam, kind village girl, gold headdress with red feathers, red and gold ao tu than dress, holding a small golden fish bowl, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-tam",
+    "giong_cit": "Quỳnh Anh",
+    "toc_do": "1.0",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/tam-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/tam/tam.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/tam-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/tam.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-chu-cuoi",
+   "ten": "Chú Cuội",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Mộc",
+   "vai": "Hồi phục, cơ động",
+   "don_co_ban": "riu",
+   "noi_tai": {
+    "ten": "Lá Đa Hồi Sinh",
+    "mo_ta": "Mỗi 3 giây hồi 3% máu tối đa."
+   },
+   "ky_nang": [
+    "Rìu Bay",
+    "Lá Đa",
+    "Bay Lên Cung Trăng"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Chu Cuoi, woodcutter boy, conical straw hat, brown tunic, holding a long wooden axe firmly, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-chu-cuoi",
+    "giong_cit": "Phạm Tuyên",
+    "toc_do": "1.05",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/chu-cuoi-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/chu-cuoi/chu-cuoi.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/chu-cuoi-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/cuoi.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-mai-an-tiem",
+   "ten": "Mai An Tiêm",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Thổ",
+   "vai": "Kinh tế, đặt bẫy",
+   "don_co_ban": "riu",
+   "noi_tai": {
+    "ten": "Tự Lực",
+    "mo_ta": "Thóc nhận được +30%. Mỗi 20 giây rơi 1 quả dưa hồi 25 máu."
+   },
+   "ky_nang": [
+    "Ném Dưa",
+    "Đảo Hoang",
+    "Gieo Hạt Dưa"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Mai An Tiem, island boy, feathered headband, red and brown tunic, holding a green striped watermelon, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-mai-an-tiem",
+    "giong_cit": "Thái Sơn",
+    "toc_do": "0.95",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/mai-an-tiem-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/mai-an-tiem/mai-an-tiem.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/mai-an-tiem-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/maiantiem.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-lang-lieu",
+   "ten": "Lang Liêu",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Hỏa",
+   "vai": "Kinh tế, tăng sức",
+   "don_co_ban": "banh",
+   "noi_tai": {
+    "ten": "Nấu Bánh",
+    "mo_ta": "Mỗi 25 giây nấu xong 1 bánh chưng: hồi 30 máu và +20% sát thương trong 6 giây."
+   },
+   "ky_nang": [
+    "Bánh Dày",
+    "Bánh Chưng",
+    "Lễ Tổ"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "ngoai_hinh": {
+    "gioi": "nam",
+    "dang": "nguoi_lon",
+    "ti_le": {
+     "vai": 1.05
+    },
+    "mat": {
+     "may": "thang",
+     "mat": "hien",
+     "mui": "cao",
+     "mieng_nghi": "mim",
+     "dau_mat": [
+      "rau_lun"
+     ],
+     "thong_so": {
+      "khoang_mat": 0.1,
+      "cao_mat": 0.0,
+      "co_mat": 1.0,
+      "nghieng_may": 4,
+      "cao_mieng": 0.0
+     }
+    },
+    "toc": {
+     "truoc": "mai_chia",
+     "sau": "ngan",
+     "bui": "bui_cao"
+    },
+    "trang_phuc": {
+     "ao_trong": "ao_dai_tay",
+     "duoi": "quan",
+     "that_lung": "dai_vai",
+     "giay": "dep"
+    },
+    "phu_kien": [],
+    "dao_cu": {
+     "tay_phai": "banh_chung"
+    },
+    "hoa_van": "song_nuoc",
+    "mau": {
+     "da": "#e7b88f",
+     "toc": "#1e140d",
+     "mat": "#4a3020",
+     "chinh": "#8a5a35",
+     "phu": "#4e7d3a",
+     "nhan": "#d6c6a0"
+    }
+   },
+   "prompt_concept": "Lang Lieu, gentle prince, gold spiky crown, light green tunic with red belt, holding a square green banh chung rice cake, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-lang-lieu",
+    "giong_cit": "Đức Trí",
+    "toc_do": "0.95",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/lang-lieu-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/lang-lieu/lang-lieu-mau-v3.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/lang-lieu-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/langlieu.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-anh-khoai",
+   "ten": "Anh Khoai",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Mộc",
+   "vai": "Khống chế",
+   "don_co_ban": "giao",
+   "noi_tai": {
+    "ten": "Khắc Nhập, Khắc Xuất",
+    "mo_ta": "Cứ 6 đòn thường thì đòn thứ 6 trói quái 1,5 giây và kéo quái gần đó lại."
+   },
+   "ky_nang": [
+    "Khắc Nhập",
+    "Cây Tre Trăm Đốt",
+    "Khắc Xuất"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Anh Khoai, farm boy, gold horned helmet, gold and red outfit, carrying a long green bamboo pole, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-anh-khoai",
+    "giong_cit": "giọng phái sinh Khoai A (Quốc Tuấn -2 st) hoặc B (Xuân Vĩnh +1,5 st)",
+    "toc_do": "1.0",
+    "trang_thai": "cho-duyet"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/anh-khoai-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/anh-khoai/anh-khoai-mau-v2.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/anh-khoai-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/anhkhoai.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-anh-hung-chu-dong-tu",
+   "ten": "Chử Đồng Tử",
+   "loai": "anh-hung (12 tướng v1.0)",
+   "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+   "he": "Thủy",
+   "vai": "Biến hóa, phòng thủ",
+   "don_co_ban": "gay",
+   "noi_tai": {
+    "ten": "Gậy Và Nón Thần",
+    "mo_ta": "Mỗi 20 giây nón thần che chở, đỡ 40 sát thương."
+   },
+   "ky_nang": [
+    "Nón Thần",
+    "Gậy Thần",
+    "Đêm Hóa Thành"
+   ],
+   "nguon_game": "mac:tram-trung-godot/scripts/hero_data.gd",
+   "prompt_concept": "Chu Dong Tu, fisherman boy, wide conical straw hat, light blue tunic, holding a wooden fishing staff firmly, chibi proportions, A-pose, symmetrical front view, full body, vinyl toy, matte clay, Pop Mart blind box style, oversized round head, big glossy eyes, chubby cheeks, soft rounded shapes, avoid thin details, isolated on plain white background",
+   "giong": {
+    "id": "gi-chu-dong-tu",
+    "giong_cit": "Quang Sơn",
+    "toc_do": "0.95",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/chu-dong-tu-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/chu-dong-tu/chu-dong-tu.glb",
+   "model_game_hien_tai": "mac:tram-trung-godot/assets/heroes/chu-dong-tu-rig.glb",
+   "chan_dung": "mac:tram-trung-godot/assets/heroes/chan-dung/chudongtu.webp",
+   "con_thieu": [
+    "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-cout",
+   "ten": "Cô Út",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Thủy",
+   "ngoai_hinh": {
+    "gioi": "nu",
+    "dang": "nguoi",
+    "ti_le": "dau:than 1:1.2",
+    "mat": "mắt sáng lanh lợi, lông mày quả quyết",
+    "toc": "tóc đen tết một bím dài vắt vai",
+    "trang_phuc": "áo bà ba xanh biển, quần đen xắn gối, thắt lưng vải đỏ",
+    "phu_kien": "túi vải đeo chéo, gà trống con đứng cạnh chân",
+    "dao_cu": "con dao nhỏ và hòn đá lửa (Sọ Dừa tặng), cầm chắc hai tay",
+    "hoa_van": "sóng nước răng lược ở viền áo",
+    "mau": {
+     "chu_dao": "#2F6FB0",
+     "phu": [
+      "#B8322A",
+      "#F6F1E4"
+     ]
+    },
+    "nhan_dien": [
+     "áo xanh biển",
+     "bím tóc dài",
+     "gà trống con",
+     "dao và đá lửa"
+    ],
+    "luu_y": "Đi cặp với Sọ Dừa; dao là dụng cụ sinh tồn, không đẫm máu. Cảnh thoát bụng cá kể nhẹ."
+   },
+   "vai": "Sinh tồn",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/cout-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/cout/cout-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/cout/game/cout-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-damsan",
+   "ten": "Đam San",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Hỏa",
+   "ngoai_hinh": {
+    "gioi": "nam",
+    "dang": "nguoi",
+    "ti_le": "dau:than 1:1.2",
+    "mat": "mắt sáng, lông mày rậm, cười hào sảng",
+    "toc": "tóc đen dài búi sau gáy",
+    "trang_phuc": "khố và áo không tay thổ cẩm Ê Đê nền đen, sọc đỏ và vàng",
+    "phu_kien": "vòng đồng ở cổ tay, cổ chân; khăn đội đầu",
+    "dao_cu": "khiên tròn to (đạo cụ quá cỡ) và giáo ngắn",
+    "hoa_van": "hoa văn thổ cẩm Ê Đê (không dùng hoa văn Đông Sơn)",
+    "mau": {
+     "chu_dao": "#2B2420",
+     "phu": [
+      "#B8862B",
+      "#B23A2E"
+     ]
+    },
+    "nhan_dien": [
+     "khiên tròn to",
+     "thổ cẩm đen sọc đỏ vàng",
+     "vòng đồng"
+    ],
+    "luu_y": "Trang phục Ê Đê phải đúng; nên nhờ người Ê Đê hoặc bảo tàng Đắk Lắk xem concept. Có thể thêm cồng chiêng nhỏ làm hiệu ứng."
+   },
+   "vai": "Chiến binh tuyến đầu",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/damsan-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/damsan/damsan-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/damsan/game/damsan-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-lieuhanh",
+   "ten": "Liễu Hạnh",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Hỏa",
+   "ngoai_hinh": {
+    "gioi": "nu",
+    "dang": "nguoi",
+    "ti_le": "dau:than 1:1.2",
+    "mat": "mắt to hiền, ánh nhìn tự tin, má hồng, miệng cười nhẹ",
+    "toc": "tóc đen búi gọn trong khăn vấn",
+    "trang_phuc": "áo tứ thân lụa đỏ son, yếm vàng, viền hoa văn trống đồng màu đồng",
+    "phu_kien": "khăn vấn đỏ, vòng tay đồng",
+    "dao_cu": "quạt giấy tròn to (đạo cụ quá cỡ)",
+    "hoa_van": "mặt trời 14 tia trên quạt, xoắn chữ S ở viền áo",
+    "mau": {
+     "chu_dao": "#C8322B",
+     "phu": [
+      "#E2B23A",
+      "#F6F1E4"
+     ]
+    },
+    "nhan_dien": [
+     "áo đỏ son",
+     "quạt tròn to",
+     "khăn vấn đỏ"
+    ],
+    "luu_y": "Thần đang được thờ (Đạo Mẫu): uy nghi, dịu dàng; không gợi cảm, không dùng vật phẩm hầu đồng, không bán trang phục thay thế."
+   },
+   "vai": "Khống chế, hồi phục",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/lieuhanh-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/lieuhanh/lieuhanh-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/lieuhanh/game/lieuhanh-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-phapvan",
+   "ten": "Pháp Vân",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Mộc",
+   "ngoai_hinh": {
+    "gioi": "nu",
+    "dang": "nguoi",
+    "ti_le": "dau:than 1:1.2",
+    "mat": "mắt khép hờ hiền, nét mặt trầm tĩnh",
+    "toc": "tóc đen dài buộc thấp, trâm sen ngọc",
+    "trang_phuc": "áo dài tay rộng trắng mây, viền xanh ngọc, khăn choàng mây cuộn",
+    "phu_kien": "vòng mây trắng bay quanh vai",
+    "dao_cu": "đám mây cuộn to như gối ôm (đạo cụ quá cỡ)",
+    "hoa_van": "vòng tròn tiếp tuyến như mây cuộn",
+    "mau": {
+     "chu_dao": "#4FA89B",
+     "phu": [
+      "#F4F6F2",
+      "#7FB3D5"
+     ]
+    },
+    "nhan_dien": [
+     "mây cuộn quanh người",
+     "trâm sen ngọc",
+     "trắng và xanh ngọc"
+    ],
+    "luu_y": "Thuộc hàng Phật (Tứ Pháp, chùa Dâu): không mặc áo cà sa nhại, không mặt đỏ kiểu tượng thờ; gọi 3 em Pháp Vũ, Pháp Lôi, Pháp Điện bằng hiệu ứng mây mưa sấm chớp, không làm 3 model riêng ở đợt này."
+   },
+   "vai": "Khống chế, triệu hồi",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/phapvan-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/phapvan/phapvan-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/phapvan/game/phapvan-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-sodua",
+   "ten": "Sọ Dừa",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Kim",
+   "ngoai_hinh": {
+    "gioi": "nam",
+    "dang": "nguoi",
+    "ti_le": "dau:than 1:1.2",
+    "mat": "mắt tròn tinh nghịch, cười toe",
+    "toc": "tóc đen ngắn lòi ra khỏi vỏ dừa",
+    "trang_phuc": "dạng 1: cậu bé trong vỏ dừa nâu, chỉ lộ mặt tay chân; dạng 2 (sau khi lột vỏ): chàng trai áo the xanh lá, khăn xếp",
+    "phu_kien": "sáo trúc đeo bên hông",
+    "dao_cu": "vỏ dừa to (là thân) và sáo trúc",
+    "hoa_van": "răng lược quanh mép vỏ dừa",
+    "mau": {
+     "chu_dao": "#7A5232",
+     "phu": [
+      "#6BA347",
+      "#F6F1E4"
+     ]
+    },
+    "nhan_dien": [
+     "vỏ dừa nâu tròn",
+     "sáo trúc",
+     "mặt cười toe"
+    ],
+    "luu_y": "Hai dạng dùng chung khung xương: dạng vỏ dừa là mặc định trong trận, dạng chàng trai cho phim và chiêu cuối. Làm 2 ảnh concept."
+   },
+   "vai": "Phòng thủ, biến hình",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/sodua-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/sodua/sodua-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/sodua/game/sodua-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-sodua-chang-trai",
+   "ten": "Sọ Dừa (chàng trai)",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Kim",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/sodua-chang-trai-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/sodua-chang-trai/sodua-chang-trai-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/sodua-chang-trai/game/sodua-chang-trai-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dot-2-thienyana",
+   "ten": "Thiên Y A Na",
+   "loai": "anh-hung đợt 2",
+   "trang_thai": "thu-nghiem",
+   "he": "Thổ",
+   "ngoai_hinh": {
+    "gioi": "nu",
+    "dang": "nguoi",
+    "ti_le": "dau:than 1:1.2",
+    "mat": "mắt dài hiền, nụ cười bao dung",
+    "toc": "tóc đen dài búi cao",
+    "trang_phuc": "áo dài kiểu Chăm màu son đất và vàng đất, khăn choàng vai, hoa văn Chăm",
+    "phu_kien": "vòng cổ và vòng tay vàng",
+    "dao_cu": "bó lúa vàng to và khúc gỗ trầm hương",
+    "hoa_van": "hoa văn Chăm (không dùng hoa văn Đông Sơn)",
+    "mau": {
+     "chu_dao": "#C9773A",
+     "phu": [
+      "#D9B44A",
+      "#7A3B2E"
+     ]
+    },
+    "nhan_dien": [
+     "son đất và vàng",
+     "bó lúa",
+     "khúc trầm hương"
+    ],
+    "luu_y": "Nữ thần Chăm (Po Nagar): phải hỏi người Chăm hoặc chuyên gia văn hóa Chăm về trang phục, hoa văn và cốt truyện trước khi chốt concept; không dùng tháp thờ làm vũ khí."
+   },
+   "vai": "Kinh tế, hỗ trợ",
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/thienyana-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/mau/thienyana/thienyana-mau.glb",
+   "model_game_hien_tai": "mac:xuong-nhan-vat/thu/tripo/thienyana/game/thienyana-game.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chọn giọng",
+    "Chưa duyệt chính thức",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dan-dat-con-lac",
+   "ten": "Con Lạc (linh vật dẫn chuyện)",
+   "loai": "dan-dat",
+   "trang_thai": "thu-nghiem (bộ kit v2)",
+   "he": null,
+   "ngoai_hinh": {
+    "gioi": "tre",
+    "mat": {
+     "mat": "tron",
+     "mieng_nghi": "khep"
+    },
+    "phu_kien": [],
+    "dao_cu": {},
+    "hoa_van": "chim_lac",
+    "mau": {
+     "da": "#e9e2d0",
+     "toc": "#3a2a1a",
+     "mat": "#2a1a10",
+     "chinh": "#5a7fa8",
+     "phu": "#f0ead8",
+     "nhan": "#d99a2b"
+    }
+   },
+   "vai": "Con Lạc — chim Lạc dẫn chuyện, hiền, hóm hỉnh (thử gốc chim)",
+   "giong": {
+    "id": "gi-con-lac",
+    "giong_cit": "Trúc Ly",
+    "toc_do": "1.1",
+    "trang_thai": "chinh-thuc"
+   },
+   "chuan_hinh": null,
+   "model_chuan": "mac:xuong-nhan-vat/thu/con-lac/con-lac.glb",
+   "model_game_hien_tai": null,
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa có bản Pop Mart qua Tripo",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dan-dat-ut",
+   "ten": "Út (người kể tiểu thuyết)",
+   "loai": "dan-dat",
+   "trang_thai": "thu-nghiem",
+   "he": null,
+   "giong": {
+    "id": "gi-con-lac",
+    "giong_cit": "Trúc Ly",
+    "toc_do": "1.1",
+    "trang_thai": "chinh-thuc"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/ut-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/ut/ut.glb",
+   "model_game_hien_tai": null,
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa gắn xương, nhép môi",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-dac-biet-tieu-tien",
+   "ten": "Tiểu Tiên (cô gái chim Lạc)",
+   "loai": "dac-biet",
+   "trang_thai": "thu-nghiem",
+   "he": null,
+   "ngoai_hinh": {
+    "gioi": "nu",
+    "dang": "popmart",
+    "ti_le": {
+     "dau": 1.05
+    },
+    "mat": {
+     "may": "manh",
+     "mat": "popmart",
+     "mui": "cham",
+     "mieng_nghi": "mim",
+     "dau_mat": [
+      "ma_hong"
+     ],
+     "thong_so": {
+      "khoang_mat": 0.15,
+      "cao_mat": -0.3,
+      "co_mat": 1.05,
+      "nghieng_may": 4,
+      "cao_mieng": 0.1
+     }
+    },
+    "toc": {
+     "truoc": "mai_bang",
+     "sau": "ngang_vai",
+     "bui": "khong"
+    },
+    "trang_phuc": {
+     "ao_trong": {
+      "id": "ao_khong_tay",
+      "mau": [
+       "#f7f2e8",
+       null,
+       "#c8362a"
+      ]
+     },
+     "ao_ngoai": {
+      "id": "ao_khoac_ngan",
+      "hoa_van": "vong_tron_tiep_tuyen"
+     },
+     "duoi": {
+      "id": "vay_ngan",
+      "mau": [
+       "#2fa39a",
+       null,
+       "#24857e"
+      ]
+     },
+     "giay": {
+      "id": "ung",
+      "mau": [
+       "#efe3cc",
+       null,
+       "#c8362a"
+      ]
+     }
+    },
+    "phu_kien": [
+     "canh_chim",
+     {
+      "id": "vong_co",
+      "mau": [
+       "#e0a830"
+      ],
+      "co": 0.1,
+      "sao": true
+     }
+    ],
+    "dao_cu": {
+     "tay_phai": {
+      "id": "dui_trong",
+      "mau": [
+       "#e0a830",
+       null,
+       "#c8362a"
+      ]
+     }
+    },
+    "hoa_van": "vong_tron_tiep_tuyen",
+    "mau": {
+     "da": "#f7dcc8",
+     "toc": "#5a3626",
+     "mat": "#8a3d22",
+     "chinh": "#efe3cc",
+     "phu": "#2fa39a",
+     "nhan": "#c8362a"
+    }
+   },
+   "vai": "Tiểu Tiên Chim Lạc — cô tiên nhỏ đội mũ chim Lạc (Pop Mart, ghép khối sạch)",
+   "giong": {
+    "id": "gi-tieu-tien",
+    "giong_cit": "Mỹ Duyên",
+    "toc_do": "1.05",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/tieu-tien-truoc-2048.png",
+   "model_chuan": null,
+   "model_game_hien_tai": null,
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa chốt bản 3D (khóa theo concept)",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-than-thu-chim-lac",
+   "ten": "Chim Lạc",
+   "loai": "than-thu",
+   "trang_thai": "thu-nghiem",
+   "he": null,
+   "giong": "chưa chọn",
+   "chuan_hinh": "mac:xuong-nhan-vat/concept/dau-vao-tripo/chim-lac-truoc-2048.png",
+   "model_chuan": "mac:xuong-nhan-vat/thu/tripo/chim-lac/chim-lac.glb",
+   "model_game_hien_tai": null,
+   "chan_dung": null,
+   "luat": [
+    "Linh thiêng, chuẩn Đông Sơn; có 2 bản: uy nghi và chibi"
+   ],
+   "con_thieu": [
+    "Chưa gắn xương cánh",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-phu-ech-con",
+   "ten": "Ếch con",
+   "loai": "phu",
+   "trang_thai": "ban-cu (Hunyuan)",
+   "he": null,
+   "giong": {
+    "id": "gi-ech-con",
+    "giong_cit": "Kim Thanh",
+    "toc_do": "1.15",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": null,
+   "model_chuan": "mac:thu-3d/game-ready/ech-con.glb",
+   "model_game_hien_tai": "mac:thu-3d/game-ready/ech-con.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa làm lại kiểu Pop Mart",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-quai-ngu-tinh",
+   "ten": "Ngư Tinh",
+   "loai": "quai (Ba Tinh)",
+   "trang_thai": "ban-cu (Hunyuan)",
+   "he": null,
+   "giong": {
+    "id": "gi-ngu-tinh",
+    "giong_cit": "Minh Triết (-8% cao độ, vang hang)",
+    "toc_do": "0.95",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": null,
+   "model_chuan": "mac:thu-3d/game-ready/ngu-tinh.glb",
+   "model_game_hien_tai": "mac:thu-3d/game-ready/ngu-tinh.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa làm lại kiểu Pop Mart qua Tripo",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-quai-ho-tinh",
+   "ten": "Hồ Tinh",
+   "loai": "quai (Ba Tinh)",
+   "trang_thai": "ban-cu (Hunyuan)",
+   "he": null,
+   "giong": {
+    "id": "gi-ho-tinh",
+    "giong_cit": "Thùy Dung",
+    "toc_do": "0.95",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": null,
+   "model_chuan": "mac:thu-3d/game-ready/ho-tinh.glb",
+   "model_game_hien_tai": "mac:thu-3d/game-ready/ho-tinh.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa làm lại kiểu Pop Mart qua Tripo",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  },
+  {
+   "id": "nv-quai-moc-tinh",
+   "ten": "Mộc Tinh",
+   "loai": "quai (Ba Tinh)",
+   "trang_thai": "ban-cu (Hunyuan)",
+   "he": null,
+   "giong": {
+    "id": "gi-moc-tinh",
+    "giong_cit": "Ngọc Trân (-6% cao độ)",
+    "toc_do": "0.9",
+    "trang_thai": "de-xuat"
+   },
+   "chuan_hinh": null,
+   "model_chuan": "mac:thu-3d/game-ready/moc-tinh.glb",
+   "model_game_hien_tai": "mac:thu-3d/game-ready/moc-tinh.glb",
+   "chan_dung": null,
+   "con_thieu": [
+    "Chưa làm lại kiểu Pop Mart qua Tripo",
+    "Tính cách, quan hệ, câu cửa miệng: chưa có"
+   ]
+  }
+ ]
+}

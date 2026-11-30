@@ -1,0 +1,2763 @@
+{
+ "ten": "Chỉ mục kho tài nguyên Đất Cổ Tích",
+ "phien_ban": "1.1",
+ "cap_nhat": "2026-11-30",
+ "goc_duong_dan": {
+  "mac": "~/Downloads/ClaudeCode/",
+  "cit": "~/CitVoiceStudio/",
+  "pf": "/mnt/project-files/ (thư mục chung dự án)"
+ },
+ "trang_thai_hop_le": [
+  "chinh-thuc",
+  "thu-nghiem",
+  "tam",
+  "cho-duyet",
+  "de-xuat",
+  "tham-khao",
+  "ban-cu",
+  "ngung"
+ ],
+ "quy_uoc_id": "<kho>-<loai>-<ten> (chữ thường, không dấu); kho: nv gi bc dc dt hu am ct tp",
+ "cach_dung": [
+  "Mọi yêu cầu đối chiếu (thiết kế, màu, giọng, luật thế giới) tra file này trước",
+  "Thêm tài sản mới: thêm 1 mục vào kho tương ứng, rồi chạy kiem_tra_chi_muc.py",
+  "Không di chuyển file gốc; chỉ mục trỏ tới vị trí hiện có"
+ ],
+ "luat_doi_chieu": [
+  {
+   "chu_de": "Phong cách",
+   "luat": "Chibi Pop Mart (đầu to tròn, mắt to long lanh, má phúng phính, khối mềm, mảng màu sạch), chung cho game và phim",
+   "nguon": "memory 26/11"
+  },
+  {
+   "chu_de": "Khóa concept",
+   "luat": "3D phải bám concept: bóng dáng IoU ≥0,9 so với concept trước/nghiêng; đường nét mặt đo từ concept",
+   "nguon": "memory 26/11 22:00"
+  },
+  {
+   "chu_de": "Màu",
+   "luat": "Concept là chuẩn màu: ΔE vùng ≤5 (vùng lớn ≤3), bão hòa ≥ −8%, tương phản ≥90%, lệch viền ≤2 px",
+   "nguon": "memory 27/11 12:40"
+  },
+  {
+   "chu_de": "Render",
+   "luat": "Preset chung AgX Punchy, key/fill/rim, tăng bão hòa, ffmpeg gắn bt709 (chống nhạt màu)",
+   "nguon": "memory 27/11 01:45"
+  },
+  {
+   "chu_de": "Kiến trúc, đạo cụ",
+   "luat": "Theo nguyên bản Việt, nhất là thời Lý, Trần; không kiểu Trung Quốc chung chung",
+   "nguon": "luật 27/11 17:49"
+  },
+  {
+   "chu_de": "Vũ khí",
+   "luat": "Gióng = tre đằng ngà; An Dương Vương = nỏ liên châu (lẫy vuốt Kim Quy)",
+   "nguon": "memory 27/11 01:45"
+  },
+  {
+   "chu_de": "Thú cưỡi",
+   "luat": "Người + thú một khối, chung bộ xương; luôn có 2 bản (có thú / không thú)",
+   "nguon": "memory dat-co-tich-thu-cuoi"
+  },
+  {
+   "chu_de": "Giọng",
+   "luat": "Mỗi nhân vật có tên một giọng duy nhất cho mọi kênh; không dùng lại giọng giữa các nhân vật có tên",
+   "nguon": "quyết định 28/11 10:10"
+  },
+  {
+   "chu_de": "Phim",
+   "luat": "Mọi hình ảnh phim dựng bằng 3D",
+   "nguon": "memory dat-co-tich-phim-tu-tieu-thuyet"
+  },
+  {
+   "chu_de": "Chim Lạc",
+   "luat": "Linh thiêng, chuẩn Đông Sơn, uy nghi; có bản chibi riêng",
+   "nguon": "memory dat-co-tich-chim-lac"
+  },
+  {
+   "chu_de": "Đối tượng",
+   "luat": "Trăm Trứng cho 13+; không ảnh hưởng nội dung phim",
+   "nguon": "quyết định 27/11"
+  },
+  {
+   "chu_de": "Trang phục",
+   "luat": "Dựa hiện vật, sử liệu Việt từng thời; nam Lý–Trần tóc ngắn/cạo; không mũ miện, long bào kiểu Minh–Thanh; ghi rõ mức A/B/C",
+   "nguon": "kho tp 28/11"
+  },
+  {
+   "chu_de": "Tripo",
+   "luat": "Mỗi lần Generate tốn credit phải có câu đồng ý gõ tay trong luồng",
+   "nguon": "memory 27/11 09:05"
+  }
+ ],
+ "kho": [
+  {
+   "id": "nv",
+   "ten": "Kho nhân vật 3D",
+   "mo_ta": "Mỗi nhân vật: concept chuẩn màu, model Tripo gốc, bản game/phim, rig, chân dung, thẻ bài, giọng.",
+   "nhom_bo_goc": "nv + bp (+ hv hoa văn)",
+   "nguon_chuan": [
+    "Concept chuẩn màu = xuong-nhan-vat/concept/dau-vao-tripo/ (chuẩn màu, chuẩn hình)",
+    "Quy trình: skill dat-co-tich-nhan-vat-3d",
+    "https://claude.ai/artifact/6D85EcCX8KLuEfMYm1Zhjt (thiết kế nhân vật gốc Lạc Việt)"
+   ],
+   "muc": [
+    {
+     "id": "nv-anh-hung-giong",
+     "ten": "Thánh Gióng",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Hỏa",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/giong-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/giong/giong.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/giong-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/giong-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/giong.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/giong/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/mau/giong/giong-tre-goc.glb",
+      "concept_giap_don_gian": "mac:xuong-nhan-vat/concept/giap-don-gian/",
+      "tripo_trong_game": "mac:tram-trung-godot/assets/heroes/tripo/giong.glb",
+      "tripo_cuoi_ngua_sat": "mac:xuong-nhan-vat/thu/tripo/giong-cuoi-ngua-sat/giong-cuoi-ngua-sat.glb",
+      "rig_khong_ngua": "mac:tram-trung-godot/assets/heroes/giong-rig-khong-ngua.glb"
+     },
+     "giong": "gi-giong",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "hỏa"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)",
+      "Ngựa sắt: chưa tách người/ngựa thành bộ xương chung"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: tre-goc (model B11, vật liệu Tripo gốc, thân tre đổi vàng ngà; ĐỀ XUẤT)",
+     "luat": [
+      "Vũ khí = cây tre đằng ngà dài, không phải gậy sắt",
+      "Thú cưỡi: 2 bản (có ngựa / không ngựa), chung bộ xương"
+     ]
+    },
+    {
+     "id": "nv-anh-hung-son-tinh",
+     "ten": "Sơn Tinh",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Thổ",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/son-tinh-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/son-tinh/son-tinh.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/son-tinh-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/son-tinh-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/sontinh.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/son-tinh/"
+     },
+     "giong": "gi-son-tinh",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "thổ"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ]
+    },
+    {
+     "id": "nv-anh-hung-an-duong-vuong",
+     "ten": "An Dương Vương",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Kim",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/an-duong-vuong-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/an-duong-vuong/an-duong-vuong.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/an-duong-vuong-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/an-duong-vuong-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/adv.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/an-duong-vuong/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/mau/an-duong-vuong/an-duong-vuong-mau-v3.glb",
+      "concept_giap_don_gian": "mac:xuong-nhan-vat/concept/giap-don-gian/"
+     },
+     "giong": "gi-an-duong-vuong",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "kim"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: v3 (dựng lại từ concept A74, 2026-11-28)",
+     "luat": [
+      "Vũ khí = nỏ liên châu (nhiều mũi, lẫy vuốt Kim Quy)"
+     ]
+    },
+    {
+     "id": "nv-anh-hung-thach-sanh",
+     "ten": "Thạch Sanh",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Kim",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/thach-sanh-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/thach-sanh/thach-sanh.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/thach-sanh-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/thach-sanh-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/thachsanh.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/thach-sanh/"
+     },
+     "giong": "gi-thach-sanh",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "kim"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ]
+    },
+    {
+     "id": "nv-anh-hung-au-co",
+     "ten": "Âu Cơ",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Mộc",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/au-co-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/au-co/au-co.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/au-co-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/au-co-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/auco.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/au-co/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/mau/au-co/au-co-mau-v3.glb",
+      "tripo_trong_game": "mac:tram-trung-godot/assets/heroes/tripo/au-co.glb"
+     },
+     "giong": "gi-au-co",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "mộc"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: v3"
+    },
+    {
+     "id": "nv-anh-hung-coc",
+     "ten": "Cóc",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Thủy",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/coc-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/coc/coc.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/coc-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/coc-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/coc.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/coc/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/mau/coc/coc-mau-v2.glb",
+      "tripo_trong_game": "mac:tram-trung-godot/assets/heroes/tripo/coc.glb"
+     },
+     "giong": "gi-coc",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "thủy"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: v2"
+    },
+    {
+     "id": "nv-anh-hung-tam",
+     "ten": "Tấm",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Thủy",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/tam-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/tam/tam.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/tam-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/tam-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/tam.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/tam/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/tripo/tam/tam.glb"
+     },
+     "giong": "gi-tam",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "thủy"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: goc"
+    },
+    {
+     "id": "nv-anh-hung-chu-cuoi",
+     "ten": "Chú Cuội",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Mộc",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/chu-cuoi-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/chu-cuoi/chu-cuoi.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/chu-cuoi-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/chu-cuoi-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/cuoi.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/chu-cuoi/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/tripo/chu-cuoi/chu-cuoi.glb"
+     },
+     "giong": "gi-chu-cuoi",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "mộc"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: goc-moi"
+    },
+    {
+     "id": "nv-anh-hung-mai-an-tiem",
+     "ten": "Mai An Tiêm",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Thổ",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/mai-an-tiem-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/mai-an-tiem/mai-an-tiem.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/mai-an-tiem-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/mai-an-tiem-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/maiantiem.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/mai-an-tiem/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/tripo/mai-an-tiem/mai-an-tiem.glb"
+     },
+     "giong": "gi-mai-an-tiem",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "thổ"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: goc-moi"
+    },
+    {
+     "id": "nv-anh-hung-lang-lieu",
+     "ten": "Lang Liêu",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Hỏa",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/lang-lieu-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/lang-lieu/lang-lieu.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/lang-lieu-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/lang-lieu-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/langlieu.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/lang-lieu/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/mau/lang-lieu/lang-lieu-mau-v3.glb"
+     },
+     "giong": "gi-lang-lieu",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "hỏa"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: v3"
+    },
+    {
+     "id": "nv-anh-hung-anh-khoai",
+     "ten": "Anh Khoai",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Mộc",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/anh-khoai-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/anh-khoai/anh-khoai.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/anh-khoai-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/anh-khoai-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/anhkhoai.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/anh-khoai/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/mau/anh-khoai/anh-khoai-mau-v2.glb"
+     },
+     "giong": "gi-anh-khoai",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "mộc"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: v2"
+    },
+    {
+     "id": "nv-anh-hung-chu-dong-tu",
+     "ten": "Chử Đồng Tử",
+     "loai": "anh-hung (12 tướng v1.0)",
+     "he": "Thủy",
+     "trang_thai": "chinh-thuc (concept + Tripo) / game dùng bản rig cũ",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/chu-dong-tu-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/chu-dong-tu/chu-dong-tu.glb",
+      "rig_dang_chay_game": "mac:tram-trung-godot/assets/heroes/chu-dong-tu-rig.glb",
+      "rig_nguon_blend": "mac:thu-3d/rig/chu-dong-tu-rig.blend",
+      "chan_dung_game": "mac:tram-trung-godot/assets/heroes/chan-dung/chudongtu.webp",
+      "the_bai_2d": "mac:co-tich-assets/hinh-the/chu-dong-tu/",
+      "ban_sua_mau_chon": "mac:xuong-nhan-vat/thu/tripo/chu-dong-tu/chu-dong-tu.glb"
+     },
+     "giong": "gi-chu-dong-tu",
+     "tag": [
+      "nhan-vat",
+      "12-tuong",
+      "thủy"
+     ],
+     "thieu": [
+      "Bản Tripo chưa tách phần, gắn xương, nhép môi (game vẫn chạy rig Hunyuan cũ)"
+     ],
+     "ghi_chu": "Bản sửa màu đã chọn: goc"
+    },
+    {
+     "id": "nv-dot-2-cout",
+     "ten": "Cô Út",
+     "loai": "anh-hung đợt 2",
+     "he": "Thủy",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/cout-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/cout.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/cout/cout.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/cout/tach/cout-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/cout/game/cout-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/cout/phim/cout-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/cout/cout-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8",
+      "cau_hinh_concept": "mac:xuong-nhan-vat/cau-hinh/dot-2/cout.json"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "thủy"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dot-2-damsan",
+     "ten": "Đam San",
+     "loai": "anh-hung đợt 2",
+     "he": "Hỏa",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/damsan-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/damsan.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/damsan/damsan.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/damsan/tach/damsan-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/damsan/game/damsan-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/damsan/phim/damsan-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/damsan/damsan-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "hỏa"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dot-2-lieuhanh",
+     "ten": "Liễu Hạnh",
+     "loai": "anh-hung đợt 2",
+     "he": "Hỏa",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/lieuhanh-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/lieuhanh.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/lieuhanh/lieuhanh.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/lieuhanh/tach/lieuhanh-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/lieuhanh/game/lieuhanh-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/lieuhanh/phim/lieuhanh-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/lieuhanh/lieuhanh-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "hỏa"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dot-2-phapvan",
+     "ten": "Pháp Vân",
+     "loai": "anh-hung đợt 2",
+     "he": "Mộc",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/phapvan-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/phapvan.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/phapvan/phapvan.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/phapvan/tach/phapvan-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/phapvan/game/phapvan-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/phapvan/phim/phapvan-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/phapvan/phapvan-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "mộc"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dot-2-sodua",
+     "ten": "Sọ Dừa",
+     "loai": "anh-hung đợt 2",
+     "he": "Kim",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/sodua-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/sodua.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/sodua/sodua.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/sodua/tach/sodua-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/sodua/game/sodua-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/sodua/phim/sodua-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/sodua/sodua-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "kim"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dot-2-sodua-chang-trai",
+     "ten": "Sọ Dừa (chàng trai)",
+     "loai": "anh-hung đợt 2",
+     "he": "Kim",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/sodua-chang-trai-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/sodua-chang-trai.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/sodua-chang-trai/sodua-chang-trai.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/sodua-chang-trai/tach/sodua-chang-trai-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/sodua-chang-trai/game/sodua-chang-trai-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/sodua-chang-trai/phim/sodua-chang-trai-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/sodua-chang-trai/sodua-chang-trai-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "kim"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dot-2-thienyana",
+     "ten": "Thiên Y A Na",
+     "loai": "anh-hung đợt 2",
+     "he": "Thổ",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/thienyana-truoc-2048.png",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tripo/thienyana.json",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/thienyana/thienyana.glb",
+      "tach_phan": "mac:xuong-nhan-vat/thu/tripo/thienyana/tach/thienyana-tach.glb",
+      "ban_game": "mac:xuong-nhan-vat/thu/tripo/thienyana/game/thienyana-game.glb",
+      "ban_phim": "mac:xuong-nhan-vat/thu/tripo/thienyana/phim/thienyana-game.glb",
+      "ban_sua_mau": "mac:xuong-nhan-vat/thu/mau/thienyana/thienyana-mau.glb",
+      "trang_duyet": "https://claude.ai/artifact/WFPt8KJGoNSAnVEQambpr8"
+     },
+     "giong": null,
+     "tag": [
+      "nhan-vat",
+      "dot-2",
+      "thổ"
+     ],
+     "thieu": [
+      "Chưa chọn giọng",
+      "Chưa duyệt chính thức"
+     ]
+    },
+    {
+     "id": "nv-dan-dat-con-lac",
+     "ten": "Con Lạc (linh vật dẫn chuyện)",
+     "loai": "dan-dat",
+     "trang_thai": "thu-nghiem (bộ kit v2)",
+     "tep": {
+      "kit_glb": "mac:xuong-nhan-vat/thu/con-lac/con-lac.glb",
+      "kit_game": "mac:xuong-nhan-vat/thu/con-lac/con-lac-game.glb",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/con-lac.json"
+     },
+     "giong": "gi-con-lac",
+     "thieu": [
+      "Chưa có bản Pop Mart qua Tripo"
+     ]
+    },
+    {
+     "id": "nv-dan-dat-ut",
+     "ten": "Út (người kể tiểu thuyết)",
+     "loai": "dan-dat",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/ut-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/ut/ut.glb",
+      "concept_v2": "mac:xuong-nhan-vat/concept/ut/v2/"
+     },
+     "giong": "gi-con-lac",
+     "thieu": [
+      "Chưa gắn xương, nhép môi"
+     ]
+    },
+    {
+     "id": "nv-dac-biet-tieu-tien",
+     "ten": "Tiểu Tiên (cô gái chim Lạc)",
+     "loai": "dac-biet",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/tieu-tien-truoc-2048.png",
+      "tripo_thu": "mac:xuong-nhan-vat/thu/tieu-tien-online/tripo-thu-1.glb",
+      "cau_hinh": "mac:xuong-nhan-vat/cau-hinh/tieu-tien.json",
+      "trang_duyet": "https://claude.ai/artifact/3D396gB38u3Ad1svRSSFJF"
+     },
+     "giong": "gi-tieu-tien",
+     "thieu": [
+      "Chưa chốt bản 3D (khóa theo concept)"
+     ]
+    },
+    {
+     "id": "nv-than-thu-chim-lac",
+     "ten": "Chim Lạc",
+     "loai": "than-thu",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "concept_chuan_mau": "mac:xuong-nhan-vat/concept/dau-vao-tripo/chim-lac-truoc-2048.png",
+      "tripo_goc": "mac:xuong-nhan-vat/thu/tripo/chim-lac/chim-lac.glb",
+      "concept_pa1": "mac:xuong-nhan-vat/concept/chim-lac/pa1-hoan-thien/",
+      "trang_duyet": "https://claude.ai/artifact/JXGBhQNc6CLQwRsMgW6WXr"
+     },
+     "luat": [
+      "Linh thiêng, chuẩn Đông Sơn; có 2 bản: uy nghi và chibi"
+     ],
+     "giong": null,
+     "thieu": [
+      "Chưa gắn xương cánh"
+     ]
+    },
+    {
+     "id": "nv-phu-ech-con",
+     "ten": "Ếch con",
+     "loai": "phu",
+     "trang_thai": "ban-cu (Hunyuan)",
+     "tep": {
+      "game_ready": "mac:thu-3d/game-ready/ech-con.glb",
+      "rig_blend": "mac:thu-3d/rig/ech-con-rig.blend"
+     },
+     "giong": "gi-ech-con",
+     "thieu": [
+      "Chưa làm lại kiểu Pop Mart"
+     ]
+    },
+    {
+     "id": "nv-quai-ngu-tinh",
+     "ten": "Ngư Tinh",
+     "loai": "quai (Ba Tinh)",
+     "trang_thai": "ban-cu (Hunyuan)",
+     "tep": {
+      "game_ready": "mac:thu-3d/game-ready/ngu-tinh.glb",
+      "rig_blend": "mac:thu-3d/rig/ngu-tinh-rig.blend"
+     },
+     "giong": "gi-ngu-tinh",
+     "thieu": [
+      "Chưa làm lại kiểu Pop Mart qua Tripo"
+     ]
+    },
+    {
+     "id": "nv-quai-ho-tinh",
+     "ten": "Hồ Tinh",
+     "loai": "quai (Ba Tinh)",
+     "trang_thai": "ban-cu (Hunyuan)",
+     "tep": {
+      "game_ready": "mac:thu-3d/game-ready/ho-tinh.glb",
+      "rig_blend": "mac:thu-3d/rig/ho-tinh-rig.blend",
+      "sprite_game": "mac:tram-trung-godot/assets/enemies/ho_tinh.webp"
+     },
+     "giong": "gi-ho-tinh",
+     "thieu": [
+      "Chưa làm lại kiểu Pop Mart qua Tripo"
+     ]
+    },
+    {
+     "id": "nv-quai-moc-tinh",
+     "ten": "Mộc Tinh",
+     "loai": "quai (Ba Tinh)",
+     "trang_thai": "ban-cu (Hunyuan)",
+     "tep": {
+      "game_ready": "mac:thu-3d/game-ready/moc-tinh.glb",
+      "rig_blend": "mac:thu-3d/rig/moc-tinh-rig.blend",
+      "sprite_game": "mac:tram-trung-godot/assets/enemies/moc_tinh.webp"
+     },
+     "giong": "gi-moc-tinh",
+     "thieu": [
+      "Chưa làm lại kiểu Pop Mart qua Tripo"
+     ]
+    },
+    {
+     "id": "nv-kit-bo-goc",
+     "ten": "Bộ kit nhân vật gốc (46 xương, mặt điêu khắc, 10 khẩu hình)",
+     "loai": "bo-phan (bp)",
+     "trang_thai": "tham-khao (kiểu dáng bị loại, giữ hệ xương + nhép môi)",
+     "tep": {
+      "bo_phan_mat": "mac:xuong-nhan-vat/bo-goc/mat/mac-dinh/",
+      "hoa_van": "mac:xuong-nhan-vat/bo-goc/hoa-van/",
+      "scripts": "mac:xuong-nhan-vat/scripts/",
+      "README": "mac:xuong-nhan-vat/README.md",
+      "tai_lieu": "https://claude.ai/artifact/8bu77EDWCpwn7qQbECd6Gm"
+     },
+     "giong": null,
+     "thieu": []
+    }
+   ],
+   "thieu": [
+    "Vua Hùng, Lạc Long Quân, Thủy Tinh, Sứ giả, Bụt, Cám, Mỵ Nương: có vai/giọng nhưng chưa có model 3D",
+    "12 tướng: bản Tripo chưa tách phần, gắn xương, nhép môi; chưa thay rig Hunyuan trong game",
+    "Bộ biểu cảm (vui, buồn, giận, sợ) cho model Tripo: chưa có",
+    "Quần chúng dân làng (nam, nữ, già, trẻ): chưa có"
+   ]
+  },
+  {
+   "id": "gi",
+   "ten": "Kho giọng nói",
+   "mo_ta": "Mỗi nhân vật có tên một giọng gốc duy nhất cho game, phim, Shorts; biến thể cảm xúc phải lấy từ chính giọng gốc đó.",
+   "nhom_bo_goc": "am (giọng)",
+   "nguon_chuan": [
+    "Bảng giọng chuẩn: skill dat-co-tich-giong-noi mục 1",
+    "https://claude.ai/artifact/2KrW4PZYkw7k3GsoR3Ps55 (bảng giọng nghe thử)",
+    "https://claude.ai/artifact/4AWtQYJov5kcjHFkAzS5hm (giọng mới phái sinh)",
+    "https://claude.ai/artifact/HN72U1BFAZaeBHw5NyCqtc (kế hoạch kho giọng vùng miền)"
+   ],
+   "muc": [
+    {
+     "id": "gi-ke-phim",
+     "ten": "Người kể phim",
+     "giong_cit": "giọng nữ Bắc ấm mới (ứng viên Đoan Trang / Ngọc Huyền / Mai Anh)",
+     "toc_do": "0.85",
+     "trang_thai": "cho-duyet",
+     "tep": {}
+    },
+    {
+     "id": "gi-con-lac",
+     "ten": "Con Lạc / Út (thoại)",
+     "giong_cit": "Trúc Ly",
+     "toc_do": "1.1",
+     "trang_thai": "chinh-thuc",
+     "tep": {}
+    },
+    {
+     "id": "gi-au-co",
+     "ten": "Âu Cơ",
+     "giong_cit": "Ngọc Linh",
+     "toc_do": "0.9",
+     "trang_thai": "chinh-thuc",
+     "tep": {}
+    },
+    {
+     "id": "gi-giong",
+     "ten": "Thánh Gióng",
+     "giong_cit": "Hải Đăng",
+     "toc_do": "0.9",
+     "trang_thai": "chinh-thuc",
+     "tep": {}
+    },
+    {
+     "id": "gi-son-tinh",
+     "ten": "Sơn Tinh",
+     "giong_cit": "Quốc Tuấn",
+     "toc_do": "0.95",
+     "trang_thai": "chinh-thuc (theo Shorts)",
+     "tep": {}
+    },
+    {
+     "id": "gi-thuy-tinh",
+     "ten": "Thủy Tinh",
+     "giong_cit": "Adam bựa",
+     "toc_do": "1.0",
+     "trang_thai": "chinh-thuc (theo Shorts)",
+     "tep": {}
+    },
+    {
+     "id": "gi-vua-hung",
+     "ten": "Vua Hùng",
+     "giong_cit": "Thanh Bình",
+     "toc_do": "0.9",
+     "trang_thai": "chinh-thuc (theo Shorts)",
+     "tep": {}
+    },
+    {
+     "id": "gi-su-gia",
+     "ten": "Sứ giả",
+     "giong_cit": "Thiện Minh",
+     "toc_do": "1.0",
+     "trang_thai": "chinh-thuc (theo Shorts)",
+     "tep": {}
+    },
+    {
+     "id": "gi-an-duong-vuong",
+     "ten": "An Dương Vương",
+     "giong_cit": "Minh Đức",
+     "toc_do": "0.9",
+     "trang_thai": "chinh-thuc (theo Shorts)",
+     "tep": {}
+    },
+    {
+     "id": "gi-thach-sanh",
+     "ten": "Thạch Sanh",
+     "giong_cit": "Xuân Vĩnh",
+     "toc_do": "0.95",
+     "trang_thai": "chinh-thuc (theo Shorts)",
+     "tep": {}
+    },
+    {
+     "id": "gi-chu-cuoi",
+     "ten": "Chú Cuội",
+     "giong_cit": "Phạm Tuyên",
+     "toc_do": "1.05",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-chu-dong-tu",
+     "ten": "Chử Đồng Tử",
+     "giong_cit": "Quang Sơn",
+     "toc_do": "0.95",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-lang-lieu",
+     "ten": "Lang Liêu",
+     "giong_cit": "Đức Trí",
+     "toc_do": "0.95",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-tam",
+     "ten": "Tấm",
+     "giong_cit": "Quỳnh Anh",
+     "toc_do": "1.0",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-coc",
+     "ten": "Cóc",
+     "giong_cit": "Adam (miền Nam)",
+     "toc_do": "1.1",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-mai-an-tiem",
+     "ten": "Mai An Tiêm",
+     "giong_cit": "Thái Sơn",
+     "toc_do": "0.95",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-but",
+     "ten": "Bụt",
+     "giong_cit": "Thiền Tâm Đức",
+     "toc_do": "0.85",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-tieu-tien",
+     "ten": "Tiểu Tiên",
+     "giong_cit": "Mỹ Duyên",
+     "toc_do": "1.05",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-ech-con",
+     "ten": "Ếch con",
+     "giong_cit": "Kim Thanh",
+     "toc_do": "1.15",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-ngu-tinh",
+     "ten": "Ngư Tinh",
+     "giong_cit": "Minh Triết (-8% cao độ, vang hang)",
+     "toc_do": "0.95",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-ho-tinh",
+     "ten": "Hồ Tinh",
+     "giong_cit": "Thùy Dung",
+     "toc_do": "0.95",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-moc-tinh",
+     "ten": "Mộc Tinh",
+     "giong_cit": "Ngọc Trân (-6% cao độ)",
+     "toc_do": "0.9",
+     "trang_thai": "de-xuat",
+     "tep": {}
+    },
+    {
+     "id": "gi-anh-khoai",
+     "ten": "Anh Khoai",
+     "giong_cit": "giọng phái sinh Khoai A (Quốc Tuấn -2 st) hoặc B (Xuân Vĩnh +1,5 st)",
+     "toc_do": "1.0",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "mau_A": "cit:giong-moi/khoai-a.wav",
+      "mau_B": "cit:giong-moi/khoai-b.wav"
+     }
+    },
+    {
+     "id": "gi-quan-chung-be-trai",
+     "ten": "Quần chúng: Bé trai",
+     "giong_cit": "giọng phái sinh (rubberband từ giọng CIT có sẵn)",
+     "toc_do": "",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "mau": "cit:giong-moi/be-trai.wav"
+     }
+    },
+    {
+     "id": "gi-quan-chung-be-gai",
+     "ten": "Quần chúng: Bé gái",
+     "giong_cit": "giọng phái sinh (rubberband từ giọng CIT có sẵn)",
+     "toc_do": "",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "mau": "cit:giong-moi/be-gai.wav"
+     }
+    },
+    {
+     "id": "gi-quan-chung-ong-gia",
+     "ten": "Quần chúng: Ông cụ",
+     "giong_cit": "giọng phái sinh (rubberband từ giọng CIT có sẵn)",
+     "toc_do": "",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "mau": "cit:giong-moi/ong-gia.wav"
+     }
+    },
+    {
+     "id": "gi-quan-chung-ba-gia",
+     "ten": "Quần chúng: Bà cụ",
+     "giong_cit": "giọng phái sinh (rubberband từ giọng CIT có sẵn)",
+     "toc_do": "",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "mau": "cit:giong-moi/ba-gia.wav"
+     }
+    },
+    {
+     "id": "gi-thu-ke-chuyen",
+     "ten": "Thử giọng kể tự nhiên A/B (ngắt, đổi nhịp, cao độ theo cảm xúc)",
+     "giong_cit": "Đoan Trang, Trúc Ly, Ngọc Linh",
+     "toc_do": "0.8-1.2",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "ban_a": "pf:kho-giong/thu-tu-nhien/ban-a.mp3",
+      "ban_b": "pf:kho-giong/thu-tu-nhien/ban-b.mp3",
+      "trang": "https://claude.ai/artifact/97FnobskXBD5hLxTNJRij6"
+     }
+    },
+    {
+     "id": "gi-thoai-tap-01",
+     "ten": "Thoại Làng Cổ Tích tập 1 (cần lồng tiếng lại)",
+     "giong_cit": "nhiều",
+     "toc_do": "",
+     "trang_thai": "ngung (sai bảng giọng)",
+     "tep": {
+      "wav": "mac:lang-co-tich/tap-01/giong/",
+      "kich_ban": "mac:lang-co-tich/tap-01/ma-nguon/kich_ban.py"
+     }
+    },
+    {
+     "id": "gi-thoai-shorts",
+     "ten": "Giọng các Shorts đã làm (33 tập)",
+     "giong_cit": "nhiều",
+     "toc_do": "",
+     "trang_thai": "chinh-thuc (đăng từ 1/12)",
+     "tep": {
+      "video": "pf:video-thu-dat-co-tich/",
+      "bao_cao": "pf:video-thu-dat-co-tich/bao-cao-kiem-tra-giong.md"
+     }
+    }
+   ],
+   "thieu": [
+    "Người kể phim: chưa chọn (3 ứng viên chờ nghe)",
+    "11 giọng 'đề xuất' chưa được duyệt bằng tai",
+    "Bản cảm xúc (vui, sợ, giận, dỗ dành) cho từng nhân vật: chưa có",
+    "Câu mẫu chuẩn mỗi nhân vật (1 câu nghe thử): chưa đủ",
+    "Giọng cho 7 tướng đợt 2: chưa chọn",
+    "Giọng miền Trung theo tỉnh, trẻ em, người già: mới có 4 giọng phái sinh chờ duyệt"
+   ]
+  },
+  {
+   "id": "bc",
+   "ten": "Kho bối cảnh và kiến trúc di tích",
+   "mo_ta": "Kiến trúc, cảnh vật, quần thể, màn chơi; mỗi mục có concept chốt, Tripo gốc, bản sạch, bản game (≤15k tam giác), bản phim.",
+   "nhom_bo_goc": "bc",
+   "nguon_chuan": [
+    "Luật: kiến trúc và đạo cụ phải theo nguyên bản Việt, nhất là thời Lý, Trần; không kiểu Trung Quốc chung chung",
+    "Quy trình: skill dat-co-tich-boi-canh-dao-cu, dung-module-ban-do-3d, dat-co-tich-phim-boi-canh"
+   ],
+   "muc": [
+    {
+     "id": "bc-lang-dinh",
+     "ten": "Đình làng",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/dinh.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/dinh.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/dinh.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/dinh.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/dinh.glb",
+      "ban_trong_tram_trung": "mac:tram-trung-godot/assets/kien-truc/dinh.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-cong-lang",
+     "ten": "Cổng làng",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/cong-lang.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/cong-lang.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/cong-lang.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/cong-lang.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/cong-lang.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-nha-ngoi",
+     "ten": "Nhà ngói 3 gian",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/nha-ngoi.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/nha-ngoi.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/nha-ngoi.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/nha-ngoi.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/nha-ngoi.glb",
+      "ban_trong_tram_trung": "mac:tram-trung-godot/assets/kien-truc/nha-ngoi.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-nha-tranh",
+     "ten": "Nhà tranh",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/nha-tranh.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/nha-tranh.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/nha-tranh.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/nha-tranh.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/nha-tranh.glb",
+      "ban_trong_tram_trung": "mac:tram-trung-godot/assets/kien-truc/nha-tranh.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-tam-quan",
+     "ten": "Tam quan chùa",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/tam-quan.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/tam-quan.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/tam-quan.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/tam-quan.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/tam-quan.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-gac-chuong",
+     "ten": "Gác chuông",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/gac-chuong.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/gac-chuong.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/gac-chuong.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/gac-chuong.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/gac-chuong.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-thap-thien-mu",
+     "ten": "Tháp chùa (kiểu Thiên Mụ)",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/thap-thien-mu.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/thap-thien-mu.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/thap-thien-mu.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/thap-thien-mu.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/thap-thien-mu.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-thap-rua",
+     "ten": "Tháp hồ (kiểu Tháp Rùa)",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/thap-rua.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/thap-rua.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/thap-rua.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/thap-rua.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/thap-rua.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-cau-son",
+     "ten": "Cầu son (kiểu Thê Húc)",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/cau-son.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/cau-son.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/cau-son.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/cau-son.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/cau-son.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-chua-mot-cot",
+     "ten": "Chùa Một Cột",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/chua-mot-cot.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/chua-mot-cot.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/chua-mot-cot.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/chua-mot-cot.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/chua-mot-cot.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": [
+      "Cột có vẻ tách rời: cần kiểm tra"
+     ]
+    },
+    {
+     "id": "bc-lang-khue-van-cac",
+     "ten": "Khuê Văn Các",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/khue-van-cac.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/khue-van-cac.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/khue-van-cac.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/khue-van-cac.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/khue-van-cac.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-cay-da",
+     "ten": "Cây đa",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/cay-da.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/cay-da.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/cay-da.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/cay-da.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/cay-da.glb",
+      "ban_trong_tram_trung": "mac:tram-trung-godot/assets/kien-truc/cay-da.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-ben-nuoc",
+     "ten": "Bến nước",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/ben-nuoc.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/ben-nuoc.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/ben-nuoc.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/ben-nuoc.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/ben-nuoc.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": [
+      "Bậc bến nước lỗi; trong làng ghép đã thay bằng khối bậc đá ong"
+     ]
+    },
+    {
+     "id": "bc-lang-gieng-nuoc",
+     "ten": "Giếng nước",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/gieng-nuoc.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/gieng-nuoc.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/gieng-nuoc.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/gieng-nuoc.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/gieng-nuoc.glb",
+      "ban_trong_tram_trung": "mac:tram-trung-godot/assets/kien-truc/gieng-nuoc.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-bui-tre",
+     "ten": "Bụi tre",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/bui-tre.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/bui-tre.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/bui-tre.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/bui-tre.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/bui-tre.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-lang-cay-dua",
+     "ten": "Cây dừa",
+     "loai": "kiến trúc / cảnh vật Làng Cổ Tích",
+     "trang_thai": "chinh-thuc (làng v25 duyệt 28/11)",
+     "tep": {
+      "concept_chot": "mac:lang-co-tich/concept-lang/chot/cay-dua.png",
+      "tripo_goc": "mac:lang-co-tich/concept-lang/tripo/goc/cay-dua.glb",
+      "ban_sach": "mac:lang-co-tich/concept-lang/tripo/sach/cay-dua.glb",
+      "ban_game": "mac:lang-co-tich/concept-lang/tripo/game/cay-dua.glb",
+      "ban_phim": "mac:lang-co-tich/concept-lang/tripo/phim/cay-dua.glb"
+     },
+     "tag": [
+      "lang-co-tich"
+     ],
+     "thieu": []
+    },
+    {
+     "id": "bc-tong-the-lang-co-tich",
+     "ten": "Làng Cổ Tích ghép hoàn chỉnh",
+     "loai": "quần thể",
+     "trang_thai": "chinh-thuc (v25, 28/11)",
+     "tep": {
+      "blend": "mac:lang-co-tich/lang-ghep/lang.blend",
+      "glb_game": "mac:lang-co-tich/lang-ghep/lang-game.glb",
+      "cau_hinh": "mac:lang-co-tich/lang-ghep/lang-ghep.json",
+      "script": "mac:lang-co-tich/lang-ghep/ghep_lang_v3.py",
+      "trang": "https://claude.ai/artifact/3E3Hdg3U8bc8Dt6wjgJKnU"
+     },
+     "thieu": [
+      "367k tam giác (mục tiêu game ≤300k)"
+     ]
+    },
+    {
+     "id": "bc-man-1-1-cong-mong-phu",
+     "ten": "Màn 1-1: Cổng làng Mông Phụ",
+     "loai": "màn chơi Trăm Trứng",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "tripo": "mac:ban-do-3d-di-tich/man-1-1/cong/tripo/cong-mong-phu.glb",
+      "game": "mac:tram-trung-godot/assets/kien-truc/cong-lang-mong-phu.glb",
+      "du_lieu_man": "pf:ban-do-3d-di-tich/man-1-1/code/ban-do/1-1.json",
+      "tham_chieu": "pf:ban-do-3d-di-tich/man-1-1/cong-tham-chieu/",
+      "trang": "https://claude.ai/artifact/Gb3a7xLgRyzBX9MPdRZAg8"
+     },
+     "thieu": []
+    },
+    {
+     "id": "bc-man-1-3-dinh-lang",
+     "ten": "Màn 1-3: Đình làng",
+     "loai": "màn chơi Trăm Trứng",
+     "trang_thai": "chinh-thuc (màu thật duyệt 27/11)",
+     "tep": {
+      "du_lieu_man": "pf:ban-do-3d-di-tich/man-1-3/code/ban-do/1-3.json",
+      "mat_bang": "pf:ban-do-3d-di-tich/man-1-3/mat-bang.svg",
+      "anh_mau_that": "pf:ban-do-3d-di-tich/man-1-3/trang-mau-that/anh/",
+      "trang": "https://claude.ai/artifact/VJGAuDNQzP6HTKg61tBeSe"
+     },
+     "thieu": []
+    },
+    {
+     "id": "bc-ke-hoach-30-man",
+     "ten": "Kế hoạch 30 màn gắn di tích",
+     "loai": "kế hoạch",
+     "trang_thai": "chinh-thuc (duyệt, thí điểm 1-1..1-3)",
+     "tep": {
+      "trang": "https://claude.ai/artifact/9VKaEmF1EjoEEu8zyMrBQ2"
+     },
+     "thieu": [
+      "27 màn còn lại chưa dựng"
+     ]
+    },
+    {
+     "id": "bc-nen-2d",
+     "ten": "Nền 2D chung (sân đình, lò rèn, đường núi, rặng tre...)",
+     "loai": "nền 2D",
+     "trang_thai": "tham-khao",
+     "tep": {
+      "nen_chung": "mac:lang-co-tich/nen-chung/",
+      "nen_video_gioi_thieu": "mac:video-gioi-thieu-12-tuong/nen/",
+      "nen_giong": "mac:giong-assets/nen/"
+     },
+     "thieu": []
+    },
+    {
+     "id": "bc-mat-dat-game",
+     "ten": "Texture mặt đất game (cỏ, đất, sân đá)",
+     "loai": "texture",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "thu_muc": "mac:tram-trung-godot/assets/ground/",
+      "cong_cu": "mac:tram-trung-godot/cong-cu/ve_nen.py"
+     },
+     "thieu": []
+    },
+    {
+     "id": "bc-canh-lo-ren",
+     "ten": "Cảnh lò rèn của Gióng (3D, kiểu vinyl)",
+     "loai": "cảnh phim",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "thu_muc": "mac:xuong-nhan-vat/thu/giong/lo-ren/",
+      "script": "mac:xuong-nhan-vat/scripts/canh_lo_ren.py"
+     },
+     "thieu": []
+    },
+    {
+     "id": "bc-ban-do-the-gioi",
+     "ten": "Bản đồ Đất Cổ Tích",
+     "loai": "bản đồ",
+     "trang_thai": "tham-khao",
+     "tep": {
+      "html": "pf:ban-do/ban-do-dat-co-tich.html",
+      "trang": "https://claude.ai/artifact/Y9WZtP2GXGKS5LWjaPeiq8"
+     },
+     "thieu": []
+    }
+   ],
+   "thieu": [
+    "Chùa thời Lý, Trần chuẩn (Phật Tích, Dâu, Phổ Minh) để đối chiếu",
+    "Rừng, núi, sông, đầm, hang yêu, thủy cung, kinh thành Cổ Loa",
+    "Ruộng lúa, chợ quê, lò gạch bản Tripo (hiện chỉ có khối)",
+    "27 màn di tích còn lại",
+    "Bầu trời và ánh sáng theo giờ dùng chung (HDRI)"
+   ]
+  },
+  {
+   "id": "dc",
+   "ten": "Kho đạo cụ và vũ khí",
+   "mo_ta": "Đạo cụ di tích, vũ khí riêng từng tướng, đồ gia dụng làng; mỗi món có nguồn tham chiếu nguyên bản.",
+   "nhom_bo_goc": "dc",
+   "nguon_chuan": [
+    "Gióng = tre đằng ngà; An Dương Vương = nỏ liên châu",
+    "Đạo cụ di tích: theo nguyên bản Lý, Trần, có ảnh tham chiếu"
+   ],
+   "muc": [
+    {
+     "id": "dc-di-tich-nghe",
+     "ten": "Nghê đá (bản tạm)",
+     "loai": "đạo cụ di tích",
+     "trang_thai": "tam (chờ concept chuẩn Lý–Trần)",
+     "tep": {
+      "tripo": "mac:ban-do-3d-di-tich/man-1-3/dao-cu/tripo/nghe-tam.glb",
+      "game": "mac:tram-trung-godot/assets/dao-cu/nghe-tam.glb",
+      "trang": "https://claude.ai/artifact/M7WyFsNoSaaEz9wjMyn9qB"
+     },
+     "thieu": [
+      "Nghê trông giống chó: cần làm lại theo nguyên bản"
+     ]
+    },
+    {
+     "id": "dc-di-tich-lu-huong",
+     "ten": "Lư hương (bản tạm)",
+     "loai": "đạo cụ di tích",
+     "trang_thai": "tam (chờ concept chuẩn Lý–Trần)",
+     "tep": {
+      "tripo": "mac:ban-do-3d-di-tich/man-1-3/dao-cu/tripo/lu-huong-tam.glb",
+      "game": "mac:tram-trung-godot/assets/dao-cu/lu-huong-tam.glb"
+     },
+     "thieu": []
+    },
+    {
+     "id": "dc-di-tich-bia-rua",
+     "ten": "Bia rùa",
+     "loai": "đạo cụ di tích",
+     "trang_thai": "thu-nghiem (concept, chưa 3D)",
+     "tep": {
+      "concept": "mac:ban-do-3d-di-tich/man-1-3/dao-cu/concept/",
+      "tham_chieu": "mac:ban-do-3d-di-tich/man-1-3/dao-cu/tham-chieu/"
+     },
+     "thieu": [
+      "Chưa chốt concept, chưa có 3D"
+     ]
+    },
+    {
+     "id": "dc-vu-khi-tre-dang-nga",
+     "ten": "Tre đằng ngà của Gióng",
+     "loai": "vũ khí",
+     "trang_thai": "thu-nghiem (concept sửa)",
+     "tep": {
+      "concept_sua": "mac:xuong-nhan-vat/concept/vu-khi-sua/giong-moi-2048.png"
+     },
+     "thieu": [
+      "Chưa có model riêng tháo rời được"
+     ]
+    },
+    {
+     "id": "dc-vu-khi-no-lien-chau",
+     "ten": "Nỏ liên châu của An Dương Vương",
+     "loai": "vũ khí",
+     "trang_thai": "thu-nghiem (concept sửa)",
+     "tep": {
+      "concept_sua": "mac:xuong-nhan-vat/concept/vu-khi-sua/an-duong-vuong-moi-2048.png"
+     },
+     "thieu": [
+      "Chưa có model riêng"
+     ]
+    },
+    {
+     "id": "dc-kit-vinyl",
+     "ten": "8 đạo cụ vinyl của bộ kit (bản thử)",
+     "loai": "đạo cụ",
+     "trang_thai": "tham-khao",
+     "tep": {
+      "script": "mac:xuong-nhan-vat/scripts/bang_dao_cu.py"
+     },
+     "thieu": []
+    },
+    {
+     "id": "dc-the-bai-2d",
+     "ten": "Hình thẻ bài 2D (96 hình + 96 thẻ đóng khung)",
+     "loai": "hình 2D",
+     "trang_thai": "ban-cu (Draw Things)",
+     "tep": {
+      "hinh": "mac:co-tich-assets/hinh-the/",
+      "the": "mac:co-tich-assets/the-hoan-chinh/",
+      "the_game": "mac:tram-trung-godot/assets/cards/"
+     },
+     "thieu": []
+    }
+   ],
+   "thieu": [
+    "Bản chính thức nghê, lư hương, bia rùa theo nguyên bản Lý–Trần",
+    "Model vũ khí rời của 12 tướng (rìu Thạch Sanh, gậy Cuội, đàn...)",
+    "Trống đồng Đông Sơn 3D (dùng cho lõi phòng thủ, thẻ, phim)",
+    "Đồ gia dụng làng: niêu, nong, nia, cối, chum, thuyền nan, quang gánh",
+    "Đạo cụ truyện: bánh chưng bánh giầy, quả dưa hấu, chiếc hài, gậy Bụt"
+   ]
+  },
+  {
+   "id": "dt",
+   "ten": "Kho chuyển động",
+   "mo_ta": "Clip dùng chung cho game và phim, đặt tên thống nhất, cùng một bộ xương để đổi nhân vật không phải làm lại.",
+   "nhom_bo_goc": "dt",
+   "nguon_chuan": [
+    "Quy trình: skill dat-co-tich-nhan-vat-3d (bước gắn xương, thư viện động tác)"
+   ],
+   "muc": [
+    {
+     "id": "dt-thu-vien-15-clip",
+     "ten": "Thư viện 15 động tác bộ xương chung",
+     "loai": "clip",
+     "clip": [
+      "idle",
+      "walk",
+      "run",
+      "turn",
+      "bow",
+      "jump_high",
+      "jump_long",
+      "spin",
+      "wave",
+      "laugh",
+      "sit",
+      "talk",
+      "drum",
+      "arms_up",
+      "attack"
+     ],
+     "trang_thai": "thu-nghiem (dùng cho bộ kit 46 xương)",
+     "tep": {
+      "script": "mac:xuong-nhan-vat/scripts/dong_tac.py",
+      "cuon_xem": "mac:xuong-nhan-vat/scripts/cuon_dong_tac.py"
+     },
+     "thieu": [
+      "Chưa chuyển sang model Tripo"
+     ]
+    },
+    {
+     "id": "dt-rig-hunyuan-4-clip",
+     "ten": "Clip của 12 tướng trong game (idle, walk, run, attack)",
+     "loai": "clip",
+     "trang_thai": "chinh-thuc (đang chạy game)",
+     "tep": {
+      "gan_xuong": "mac:thu-3d/scripts/",
+      "cau_hinh": "mac:thu-3d/rig/cau-hinh/"
+     },
+     "ghi_chu": "Kiểu đánh: đâm (Thạch Sanh, Lang Liêu, Chử Đồng Tử), chém (Cóc, Cuội), nỏ (ADV), đẩy phép (Sơn Tinh, Âu Cơ, Tấm, Mai An Tiêm), quét tre (Anh Khoai), giáo/tre (Gióng)",
+     "thieu": []
+    },
+    {
+     "id": "dt-nhep-moi",
+     "ten": "Nhép môi 10 khẩu hình + chớp mắt + 9 biểu cảm",
+     "loai": "mặt",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "nhep_moi": "mac:xuong-nhan-vat/scripts/nhep_moi.py",
+      "mat_hoat": "mac:xuong-nhan-vat/scripts/mat_hoat.py"
+     },
+     "thieu": [
+      "Chưa áp cho mặt Tripo"
+     ]
+    },
+    {
+     "id": "dt-tripo-tach-game",
+     "ten": "Tripo → tách phần → bản game/phim (đợt 2)",
+     "loai": "quy trình",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "script": "mac:xuong-nhan-vat/scripts/tripo_sang_game.py"
+     },
+     "thieu": []
+    },
+    {
+     "id": "dt-ngoai-kaykit-anim",
+     "ten": "KayKit Character Animations 1.1 (Kay Lousberg)",
+     "loai": "thư viện clip ngoài",
+     "giay_phep": "CC0 1.0",
+     "nguon": "https://kaylousberg.itch.io/kaykit-character-animations",
+     "trang_thai": "tham-khao (đã tải, chưa chuyển xương)",
+     "hop_khung_46": "Tốt nhất: 23 xương, tỉ lệ chibi đầu to. Thiếu neck, clavicle, thumb (giữ tư thế nghỉ); handslot → prop_L/prop_R. Ưu tiên 1.",
+     "so_clip": "Rig_Medium 139 + Rig_Large 34 (chung, di chuyển, cận chiến, tầm xa, công cụ, ngồi/nằm/cổ vũ)",
+     "tep": {
+      "thu_muc": "mac:thu-vien-chuyen-dong/KayKit-Character-Animations/",
+      "ban_do_xuong": "mac:thu-vien-chuyen-dong/ban-do-xuong.json"
+     },
+     "thieu": [
+      "Chưa chuyển sang bộ 46 xương"
+     ]
+    },
+    {
+     "id": "dt-ngoai-quaternius-ual",
+     "ten": "Quaternius Universal Animation Library 1 + 2",
+     "loai": "thư viện clip ngoài",
+     "giay_phep": "CC0 1.0",
+     "nguon": "https://quaternius.com/packs/universalanimationlibrary.html ; https://quaternius.itch.io/universal-animation-library-2",
+     "trang_thai": "tham-khao (đã tải bản Standard, chưa chuyển xương)",
+     "hop_khung_46": "Khá: 65 xương kiểu UE mannequin, đủ đòn và ngón; tỉ lệ người lớn nên phải bù mở vai. Hợp clip đời thường, làm ruộng, trèo cho phim. Ưu tiên 2.",
+     "so_clip": "86 (43 + 43), mỗi bộ có bản root motion _RM; UAL2 kèm .blend và ma-nơ-canh nữ",
+     "tep": {
+      "ual1": "mac:thu-vien-chuyen-dong/UAL1-Standard/",
+      "ual2": "mac:thu-vien-chuyen-dong/UAL2-Standard/"
+     },
+     "thieu": [
+      "Chưa chuyển sang bộ 46 xương"
+     ]
+    },
+    {
+     "id": "dt-ngoai-monogon",
+     "ten": "Free Essential Animation pack (monogon)",
+     "loai": "thư viện clip ngoài",
+     "giay_phep": "CC0 1.0",
+     "nguon": "https://maxparata.itch.io/cc0-animations",
+     "trang_thai": "tham-khao (đã tải)",
+     "hop_khung_46": "Ít giá trị: chỉ 5 clip fbx (Idle, Run, Attack, Hit, Death), dùng dự phòng.",
+     "tep": {
+      "thu_muc": "mac:thu-vien-chuyen-dong/monogon-Essential-CC0/"
+     },
+     "thieu": []
+    },
+    {
+     "id": "dt-ngoai-mixamo",
+     "ten": "Mixamo (Adobe)",
+     "loai": "thư viện clip ngoài + gắn xương tự động",
+     "giay_phep": "Miễn phí dùng trong game/phim (kể cả thương mại), cấm bán lại file clip thô; cần tài khoản Adobe",
+     "nguon": "https://www.mixamo.com",
+     "trang_thai": "de-xuat (chưa tải: người dùng phải tự đăng nhập Adobe)",
+     "hop_khung_46": "Tốt cho clip diễn phim (khóc, sợ, ôm, chỉ tay, cúi lạy). Xương mixamorig ánh xạ đủ 25 xương thân (bảng mixamo trong ban_do_xuong). Tự gắn xương thì tay chibi hay lỗi, nên chỉ lấy clip.",
+     "tep": {
+      "ban_do_xuong": "mac:thu-vien-chuyen-dong/ban-do-xuong.json"
+     },
+     "thieu": [
+      "Người dùng đăng nhập mixamo.com, tải FBX 'Without Skin' 30 fps vào thu-vien-chuyen-dong/mixamo/"
+     ]
+    },
+    {
+     "id": "dt-ngoai-accurig",
+     "ten": "ActorCore AccuRIG (Reallusion)",
+     "loai": "công cụ gắn xương tự động",
+     "giay_phep": "Miễn phí, model xuất ra dùng thương mại được (theo điều khoản ActorCore)",
+     "nguon": "https://actorcore.reallusion.com/auto-rig",
+     "trang_thai": "de-xuat (chưa cài)",
+     "hop_khung_46": "Gắn xương cho model Tripo không qua bộ kit; ra xương kiểu CC/Mixamo rồi ánh xạ. Chỉ cần nếu bộ gắn xương của mình không đủ.",
+     "tep": {},
+     "thieu": [
+      "Cài app trên Mac nếu cần"
+     ]
+    },
+    {
+     "id": "dt-ngoai-rigify",
+     "ten": "Rigify (addon có sẵn trong Blender)",
+     "loai": "công cụ dựng rig",
+     "giay_phep": "GPL (addon); rig và clip tạo ra thuộc mình",
+     "nguon": "https://docs.blender.org/manual/en/latest/addons/rigging/rigify/",
+     "trang_thai": "tham-khao",
+     "hop_khung_46": "Dùng làm rig điều khiển (IK/FK) cho phim khi diễn tay; xuất game vẫn nướng về 46 xương deform.",
+     "tep": {},
+     "thieu": []
+    },
+    {
+     "id": "dt-ngoai-tripo-autorig",
+     "ten": "Tripo auto-rig + clip mẫu",
+     "loai": "gắn xương tự động (dịch vụ)",
+     "giay_phep": "Theo gói Tripo đang dùng (bản trả phí: dùng thương mại)",
+     "nguon": "https://www.tripo3d.ai",
+     "trang_thai": "de-xuat (tốn credit)",
+     "hop_khung_46": "Ra xương kiểu Mixamo, nhanh cho nhân vật phụ; nhân vật chính vẫn dùng bộ 46 xương.",
+     "tep": {},
+     "thieu": []
+    },
+    {
+     "id": "dt-lop-nguoi-that",
+     "ten": "Lớp 'người thật' cho động tác (đi/chạy theo số liệu người, ghim chân IK, giới hạn khớp)",
+     "loai": "quy trình",
+     "trang_thai": "cho-duyet (bật bằng NGUOI_THAT=1; game chưa nướng lại)",
+     "tep": {
+      "lop": "mac:xuong-nhan-vat/scripts/nguoi_that.py",
+      "do": "mac:xuong-nhan-vat/scripts/do_nguoi_that.py",
+      "skill": "mac:.claude/skills/nhan-vat-cu-dong-nguoi-that/SKILL.md",
+      "video": "mac:xuong-nhan-vat/thu/nguoi-that/sat-that/so-sanh.mp4",
+      "trang": "https://claude.ai/artifact/3e2UeVLw3ya2ABd3FuJk3d"
+     },
+     "thieu": [
+      "Nướng lại nhân vật game với NGUOI_THAT=1 sau khi duyệt",
+      "Sửa gối nghỉ ưỡn ở Sát Thát, hoàng hậu Lê trung hưng",
+      "Ghim chân cho nhảy, đánh, quay"
+     ]
+    },
+    {
+     "id": "dt-ke-hoach-chuyen-xuong",
+     "ten": "Kế hoạch chuyển clip ngoài sang bộ 46 xương",
+     "loai": "quy trình",
+     "trang_thai": "de-xuat (chưa chạy)",
+     "tep": {
+      "ke_hoach": "mac:thu-vien-chuyen-dong/ke-hoach-chuyen-xuong.md",
+      "readme": "mac:thu-vien-chuyen-dong/README.md",
+      "ban_do_xuong": "mac:thu-vien-chuyen-dong/ban-do-xuong.json"
+     },
+     "thieu": [
+      "Viết chuyen_xuong.py",
+      "Thử Út × 6 clip KayKit"
+     ]
+    }
+   ],
+   "thieu": [
+    "Bộ xương chung cho model Tripo (retarget) + gắn cho 12 tướng (kế hoạch: dt-ke-hoach-chuyen-xuong)",
+    "Clip diễn cho phim: khóc, sợ, ôm, chỉ tay, ngã, cúi lạy, chèo thuyền",
+    "Clip đánh theo từng vũ khí (tre, nỏ, rìu, phép) bản Tripo",
+    "Clip cưỡi thú (ngựa sắt, voi chín ngà, Kim Quy)",
+    "Bộ emote cho game (chào, ăn mừng, buồn)"
+   ]
+  },
+  {
+   "id": "hu",
+   "ten": "Kho hiệu ứng và preset render",
+   "mo_ta": "Hiệu ứng game, hiệu ứng phim (nước, lửa, mưa, sương), shader, preset ánh sáng và render chuẩn màu.",
+   "nhom_bo_goc": "(mới, ngoài 8 nhóm Bộ gốc)",
+   "nguon_chuan": [
+    "Luật hiệu ứng: khối cel đặc, 3 tông + viền cùng màu, không cộng sáng; đồng Đông Sơn chỉ cho tuyệt chiêu/lên cấp/tiến hóa; đỏ tía chỉ cho cảnh báo của quái",
+    "Màu: concept là chuẩn; ΔE vùng ≤5 (vùng lớn ≤3), độ bão hòa không giảm quá 8%, tương phản ≥90%"
+   ],
+   "muc": [
+    {
+     "id": "hu-chibi-keo-gom",
+     "ten": "Hiệu ứng chibi 'kẹo gốm Đông Sơn' (124 hiệu ứng, 232 atlas)",
+     "loai": "VFX game",
+     "trang_thai": "chinh-thuc (duyệt 27/11)",
+     "tep": {
+      "game": "mac:tram-trung-godot/assets/fx/chibi/",
+      "cong_cu": "pf:tram-trung-godot/hieu-ung-chibi/cong-cu/",
+      "mau": "pf:tram-trung-godot/hieu-ung-chibi/mau/",
+      "trang_luat": "https://claude.ai/artifact/9KphbuwAuE9qnBcFjs2agw",
+      "trang_trong_tran": "https://claude.ai/artifact/6WP5f1ksmYLbK4hqkpa3ck"
+     },
+     "thieu": []
+    },
+    {
+     "id": "hu-shader-game",
+     "ten": "Shader nhân vật, mặt đất, màn mở đầu",
+     "loai": "shader",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "thu_muc": "mac:tram-trung-godot/shaders/"
+     },
+     "thieu": []
+    },
+    {
+     "id": "hu-moi-truong-phim",
+     "ten": "Nước, lửa, môi trường phim (thử cảnh 22)",
+     "loai": "VFX phim",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "nuoc": "pf:phim-thu/code/nuoc_song.py",
+      "lua": "pf:phim-thu/code/thu_lua.py",
+      "moi_truong": "pf:phim-thu/code/moi_truong.py",
+      "anh_sang_theo_gio": "pf:phim-thu/code/thoi_gian.py",
+      "trang": "https://claude.ai/artifact/7nqDKtWDmRcuJH5jdDDvZv"
+     },
+     "thieu": []
+    },
+    {
+     "id": "hu-preset-render",
+     "ten": "Preset render chuẩn màu (AgX Punchy, key/fill/rim, +bão hòa, ffmpeg bt709)",
+     "loai": "preset",
+     "trang_thai": "chinh-thuc (luật 27/11)",
+     "tep": {
+      "preset_json": "mac:kho-chi-muc/preset-render.json",
+      "script": "mac:xuong-nhan-vat/scripts/mau_render.py"
+     },
+     "thieu": []
+    },
+    {
+     "id": "hu-do-mau-concept",
+     "ten": "Đo màu so với concept (ΔE, độ bão hòa, tương phản, độ nét)",
+     "loai": "kiểm tra",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "script": "mac:xuong-nhan-vat/scripts/so_mau_concept.py",
+      "skill_mac": "mac:.claude/skills/nhan-vat-mau-sat-concept/"
+     },
+     "thieu": []
+    }
+   ],
+   "thieu": [
+    "Thư viện mưa, sương, khói, bụi, lá rơi dùng lại được cho phim",
+    "1 file preset ánh sáng theo giờ (sáng, trưa, chiều, đêm, mưa) + LUT",
+    "Hiệu ứng phim đã duyệt (cảnh 22 còn chờ duyệt)"
+   ]
+  },
+  {
+   "id": "am",
+   "ten": "Kho âm thanh",
+   "mo_ta": "Tiếng động (foley, SFX), âm nền theo nơi chốn, nhạc ngũ cung và chủ đề nhân vật, mẫu trộn âm.",
+   "nhom_bo_goc": "am",
+   "nguon_chuan": [
+    "Quy trình: skill dat-co-tich-phim-tieng-dong, dat-co-tich-phim-am-nen, dat-co-tich-phim-am-nhac (chuẩn −14 LUFS)"
+   ],
+   "muc": [
+    {
+     "id": "am-sfx-game",
+     "ten": "Tiếng động game (42 tiếng, tự tổng hợp)",
+     "loai": "SFX",
+     "trang_thai": "chinh-thuc (duyệt 25/11)",
+     "danh_sach": [
+      "banh",
+      "bi_danh",
+      "cat",
+      "chim",
+      "da",
+      "dan",
+      "dua",
+      "gay",
+      "giao",
+      "gio",
+      "hac",
+      "hoi_mau",
+      "keo",
+      "la",
+      "le_to",
+      "len_cap",
+      "lua",
+      "mua",
+      "no",
+      "no_ban",
+      "no_lon",
+      "nui",
+      "nuoc",
+      "nut",
+      "phep",
+      "quet",
+      "riu",
+      "roi",
+      "rui_bay",
+      "set",
+      "ten",
+      "thoc",
+      "trang",
+      "tre",
+      "tre_dam",
+      "trieu_hoi",
+      "trong",
+      "trum_ra",
+      "trung",
+      "trung_manh",
+      "vay_quanh",
+      "vo_gom"
+     ],
+     "tep": {
+      "thu_muc": "mac:tram-trung-godot/assets/am-thanh/",
+      "cong_cu": "mac:tram-trung-godot/cong-cu/tao_am_thanh.py",
+      "demo": "pf:tram-trung-godot/am-thanh/demo-am-thanh.mp4"
+     },
+     "thieu": []
+    },
+    {
+     "id": "am-nhac-game",
+     "ten": "Nhạc game ngũ cung (6 bản: sảnh, trận, trùm, thắng, thua, mini game)",
+     "loai": "nhạc",
+     "trang_thai": "chinh-thuc",
+     "danh_sach": [
+      "nhac_mini",
+      "nhac_sanh",
+      "nhac_thang",
+      "nhac_thua",
+      "nhac_tran",
+      "nhac_trum"
+     ],
+     "tep": {
+      "thu_muc": "mac:tram-trung-godot/assets/am-thanh/"
+     },
+     "thieu": []
+    },
+    {
+     "id": "am-tron-phim",
+     "ten": "Trộn âm phim thử (cảnh 22)",
+     "loai": "mix",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "script": "pf:phim-thu/code/tron_am2.py",
+      "am": "pf:phim-thu/code/am22c.wav"
+     },
+     "thieu": []
+    },
+    {
+     "id": "am-lo-ren",
+     "ten": "Âm cảnh lò rèn",
+     "loai": "ambience",
+     "trang_thai": "thu-nghiem",
+     "tep": {
+      "thu_muc": "mac:xuong-nhan-vat/thu/giong/lo-ren/",
+      "script": "mac:xuong-nhan-vat/scripts/am_thanh_canh.py"
+     },
+     "thieu": []
+    }
+   ],
+   "thieu": [
+    "Âm nền theo nơi chốn (đầm đêm, làng trưa, rừng, mưa, hang yêu, dưới nước): chưa có kho file",
+    "Nhạc chủ đề riêng 12 tướng: chưa có",
+    "Foley có giấy phép (nước, tre, gỗ, đồng, bước chân): chưa gom",
+    "Mẫu trộn âm chuẩn cho Shorts và phim 5 phút"
+   ]
+  },
+  {
+   "id": "ct",
+   "ten": "Kho cốt truyện và thế giới",
+   "mo_ta": "Luật thế giới, dòng thời gian, hồ sơ nhân vật, kho truyện chưa dùng, kịch bản và mẫu kịch bản.",
+   "nhom_bo_goc": "(mới, ngoài 8 nhóm Bộ gốc)",
+   "nguon_chuan": [
+    "Kinh thư thế giới là luật gốc; tiểu thuyết dùng sổ nhất quán",
+    "Đối tượng game: 13+"
+   ],
+   "muc": [
+    {
+     "id": "ct-kinh-thu-the-gioi",
+     "ten": "Kinh thư thế giới (đa thế giới, dòng thời gian 8 thời kỳ, ~50 truyện chưa dùng)",
+     "loai": "luật thế giới",
+     "trang_thai": "cho-duyet",
+     "tep": {
+      "trang": "https://claude.ai/artifact/U9yagNcCRfAeg6AqBySouh"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-tieu-thuyet",
+     "ten": "Tiểu thuyết Trống Đồng Mẹ: cốt truyện + 9 cảnh giới",
+     "loai": "tiểu thuyết",
+     "trang_thai": "cho-duyet (Phần I duyệt, Phần II chờ duyệt)",
+     "tep": {
+      "trang": "https://claude.ai/artifact/EptjJb41VjMph2XcBp2QJp",
+      "so_nhat_quan": "pf:dat-co-tich/tieu-thuyet/so-nhat-quan.md",
+      "tom_tat_chuong": "pf:dat-co-tich/tieu-thuyet/tom-tat-chuong.md",
+      "tu_dien": "pf:dat-co-tich/tieu-thuyet/tu-dien.md"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-tai-lieu-tac-pham",
+     "ten": "Tài liệu tác phẩm Trăm Trứng (nhân vật, gameplay, cốt truyện)",
+     "loai": "hồ sơ",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "trang": "https://claude.ai/artifact/UzsDNvCXg8b4o38g481i39"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-the-nhan-vat",
+     "ten": "Bộ thẻ 12 nhân vật",
+     "loai": "hồ sơ nhân vật",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "trang": "https://claude.ai/artifact/DVQLa1oJPpQhad2cHbgie6"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-ky-nang-12-tuong",
+     "ten": "Bảng kỹ năng 12 tướng",
+     "loai": "game",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "trang": "https://claude.ai/artifact/R9vk9xcDqm9kPcMEJHmwRp"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-thiet-ke-nhan-vat-goc",
+     "ten": "Thiết kế nhân vật 3D gốc Lạc Việt (bảng màu, biểu tượng)",
+     "loai": "thiết kế",
+     "trang_thai": "tham-khao",
+     "tep": {
+      "trang": "https://claude.ai/artifact/6D85EcCX8KLuEfMYm1Zhjt"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-cot-truyen-giu-chan",
+     "ten": "Trăm Trứng 1.0: cốt truyện giữ chân + mini game",
+     "loai": "game",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "trang": "https://claude.ai/artifact/D8a2N2BGwmn9Q3SRms7jh7"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-lang-co-tich-series",
+     "ten": "Làng Cổ Tích: series phim 5 phút",
+     "loai": "phim",
+     "trang_thai": "chinh-thuc (đã chọn hướng sitcom)",
+     "tep": {
+      "trang": "https://claude.ai/artifact/PPsCRDB4J7M7Wj6aF9h4LT",
+      "kich_ban_tap_01": "mac:lang-co-tich/tap-01/ma-nguon/kich_ban.py"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-chien-luoc-video",
+     "ten": "Chiến lược video + kênh @datcotich",
+     "loai": "kênh",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "trang": "https://claude.ai/artifact/8VFhUXtuu7VfdYbVWbheno",
+      "lich_dang": "pf:kenh-youtube/tu-dong/lich-dang.csv",
+      "brand": "pf:kenh-youtube/brand/",
+      "caption": "pf:tieu-de-caption-hashtag.md"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-ban-quyen",
+     "ten": "Hồ sơ đăng ký quyền tác giả",
+     "loai": "pháp lý",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "trang": "https://claude.ai/artifact/7U6k6Khko4tTpu5pBkJa6r",
+      "hinh": "pf:ban-quyen/hinh/"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-gong-giu-lang",
+     "ten": "Gióng: Giữ Làng (đóng băng)",
+     "loai": "game",
+     "trang_thai": "ngung (đóng băng)",
+     "tep": {
+      "kich_ban": "https://claude.ai/artifact/K8Bo2KPJKvuTgh6GYbXNub",
+      "web": "pf:giong-webgame/giong-giu-lang.html"
+     },
+     "thieu": []
+    },
+    {
+     "id": "ct-ho-so-nhan-vat",
+     "ten": "Hồ sơ nhân vật thống nhất (1 mục/nhân vật: hệ, vai, kỹ năng, ngoại hình, vũ khí, giọng, model chuẩn)",
+     "loai": "hồ sơ nhân vật",
+     "trang_thai": "chinh-thuc (gom tự động từ nguồn đã chốt)",
+     "tep": {
+      "json": "mac:kho-chi-muc/ho-so-nhan-vat.json",
+      "script": "mac:kho-chi-muc/ho_so_nhan_vat.py"
+     },
+     "ghi_chu": "Sinh lại bằng ho_so_nhan_vat.py sau khi sửa chi-muc.json hoặc hero_data.gd",
+     "thieu": [
+      "Chưa có tính cách, quan hệ, câu cửa miệng"
+     ]
+    },
+    {
+     "id": "ct-ban-do-tong-the",
+     "ten": "Bản đồ tổng thể dự án (5 tuyến, mốc Trung thu 2027)",
+     "loai": "lộ trình",
+     "trang_thai": "chinh-thuc",
+     "tep": {
+      "ghi_chu": "xem memory dat-co-tich-ban-do-tong-the"
+     },
+     "thieu": []
+    }
+   ],
+   "thieu": [
+    "Hồ sơ nhân vật: còn thiếu tính cách, quan hệ, câu cửa miệng (phần ngoại hình, hệ, kỹ năng, giọng, model đã gom)",
+    "Mẫu kịch bản chuẩn cho Shorts, phim 5 phút, cắt cảnh game",
+    "Bảng luật thế giới dạng máy đọc được để tự kiểm tra kịch bản",
+    "Kinh thư thế giới và Phần II tiểu thuyết: chưa duyệt"
+   ]
+  },
+  {
+   "id": "tp",
+   "ten": "Kho trang phục Việt cổ",
+   "mo_ta": "Bộ thay đồ theo thời kỳ (Đông Sơn, Lý, Trần, Lê sơ, Lê trung hưng) × tầng lớp; tách 9 khe bộ phận (mu, toc, than, ngoai, dai, giay, trang_suc, dau_an, dao_cu) dùng chung rig 46 xương.",
+   "nhom_bo_goc": "tp (+ bp bộ phận)",
+   "nguon_chuan": [
+    "Danh mục: mac:trang-phuc/tp-bo-suu-tap.json (nguồn sinh: mac:trang-phuc/du-lieu.js)",
+    "Trang duyệt: https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7",
+    "Luật: dựa hiện vật/sử liệu Việt; mức A hiện vật, B sử liệu, C phục dựng phải ghi rõ"
+   ],
+   "muc": [
+    {
+     "id": "tp-dongson-lac-vuong",
+     "ten": "Lạc vương – lễ hội trống đồng",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "dongson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "dongson",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-dongson-lac-tuong",
+     "ten": "Lạc tướng – chiến binh thuyền",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "dongson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "dongson",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-dongson-dan-nam",
+     "ten": "Trai làng Lạc Việt",
+     "loai": "bo-trang-phuc/dan",
+     "thoi_ky": "dongson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "dongson",
+      "dan"
+     ]
+    },
+    {
+     "id": "tp-dongson-nu",
+     "ten": "Thiếu nữ Lạc Việt (theo cán kiếm Núi Nưa)",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "dongson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "dongson",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-ly-quan-van",
+     "ten": "Quan văn thời Lý (lệ 1059)",
+     "loai": "bo-trang-phuc/quan",
+     "thoi_ky": "ly",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "B/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "ly",
+      "quan"
+     ]
+    },
+    {
+     "id": "tp-ly-vo-tuong",
+     "ten": "Võ tướng Lý (theo Kim Cương Long Đọi)",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "ly",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "ly",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-ly-dan",
+     "ten": "Dân Thăng Long thời Lý",
+     "loai": "bo-trang-phuc/dan",
+     "thoi_ky": "ly",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "ly",
+      "dan"
+     ]
+    },
+    {
+     "id": "tp-ly-tien-nu",
+     "ten": "Tiên nữ nhạc công (bệ đá Phật Tích)",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "ly",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "ly",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-tran-truc-lam",
+     "ten": "Thượng hoàng Trúc Lâm",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "tran",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tran",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-tran-sat-that",
+     "ten": "Quân Sát Thát (1285)",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "tran",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "B",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tran",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-tran-quan-van",
+     "ten": "Quan văn thời Trần",
+     "loai": "bo-trang-phuc/quan",
+     "thoi_ky": "tran",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tran",
+      "quan"
+     ]
+    },
+    {
+     "id": "tp-tran-nu",
+     "ten": "Thiếu nữ thời Trần",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "tran",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tran",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-leso-quan-van",
+     "ten": "Quan văn Lê sơ (Hồng Đức)",
+     "loai": "bo-trang-phuc/quan",
+     "thoi_ky": "leso",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "B/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "leso",
+      "quan"
+     ]
+    },
+    {
+     "id": "tp-leso-vo-tuong",
+     "ten": "Nghĩa quân Lam Sơn",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "leso",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "leso",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-leso-nu",
+     "ten": "Phụ nữ Lê sơ",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "leso",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "B/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "leso",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-vua",
+     "ten": "Vua Lê – đại lễ",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "B",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-quan",
+     "ten": "Quan Lê – Trịnh (mũ cánh chuồn)",
+     "loai": "bo-trang-phuc/quan",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "quan"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-hoang-hau",
+     "ten": "Hoàng hậu (theo tượng Trịnh Thị Ngọc Trúc)",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-dan-nam",
+     "ten": "Trai làng hội đình (TK XVII)",
+     "loai": "bo-trang-phuc/dan",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "dan"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-nu",
+     "ten": "Thôn nữ Đàng Ngoài",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-haibatrung-trung-vuong",
+     "ten": "Trưng Vương ra trận",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "haibatrung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "haibatrung",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-haibatrung-nu-tuong",
+     "ten": "Nữ tướng Lạc Việt (Lê Chân, Thánh Thiên...)",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "haibatrung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "haibatrung",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-haibatrung-dan-binh",
+     "ten": "Nghĩa binh Mê Linh",
+     "loai": "bo-trang-phuc/dan",
+     "thoi_ky": "haibatrung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "haibatrung",
+      "dan"
+     ]
+    },
+    {
+     "id": "tp-ho-quan",
+     "ten": "Quan nhà Hồ",
+     "loai": "bo-trang-phuc/quan",
+     "thoi_ky": "ho",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "ho",
+      "quan"
+     ]
+    },
+    {
+     "id": "tp-ho-linh-than-co",
+     "ten": "Lính súng thần cơ Tây Đô",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "ho",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "ho",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-chua-trinh",
+     "ten": "Chúa Trịnh – phủ Liêu",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "B/C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-letrunghung-kieu-binh",
+     "ten": "Kiêu binh phủ chúa",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "letrunghung",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "letrunghung",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-tayson-quang-trung",
+     "ten": "Quang Trung ra Bắc (1789)",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "tayson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tayson",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-tayson-quan",
+     "ten": "Quân Tây Sơn",
+     "loai": "bo-trang-phuc/dan",
+     "thoi_ky": "tayson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tayson",
+      "dan"
+     ]
+    },
+    {
+     "id": "tp-tayson-bui-thi-xuan",
+     "ten": "Nữ tướng Bùi Thị Xuân",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "tayson",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "C",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "tayson",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-nguyen-vua",
+     "ten": "Vua Nguyễn – đại triều",
+     "loai": "bo-trang-phuc/vua",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A/B",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "vua"
+     ]
+    },
+    {
+     "id": "tp-nguyen-quan-van",
+     "ten": "Quan văn triều Nguyễn",
+     "loai": "bo-trang-phuc/quan",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "quan"
+     ]
+    },
+    {
+     "id": "tp-nguyen-quan-vo",
+     "ten": "Quan võ triều Nguyễn",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-nguyen-hoang-hau",
+     "ten": "Hoàng hậu triều Nguyễn",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A/B",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "nu"
+     ]
+    },
+    {
+     "id": "tp-nguyen-linh",
+     "ten": "Lính lệ, thị vệ",
+     "loai": "bo-trang-phuc/vo-tuong",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "vo-tuong"
+     ]
+    },
+    {
+     "id": "tp-nguyen-dan-nam",
+     "ten": "Thầy đồ, dân nam",
+     "loai": "bo-trang-phuc/dan",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "dan"
+     ]
+    },
+    {
+     "id": "tp-nguyen-dan-nu",
+     "ten": "Thôn nữ đội nón lá",
+     "loai": "bo-trang-phuc/nu",
+     "thoi_ky": "nguyen",
+     "trang_thai": "de-xuat",
+     "muc_bang_chung": "A",
+     "tep": {
+      "danh_muc": "mac:trang-phuc/tp-bo-suu-tap.json",
+      "trang_duyet": "https://claude.ai/artifact/NTTAZTirKGRsR6izguMQh7"
+     },
+     "tag": [
+      "trang-phuc",
+      "nguyen",
+      "nu"
+     ]
+    }
+   ],
+   "thieu": [
+    "Chưa có concept 2D trên ma-nơ-canh cho bộ nào",
+    "Chưa có thân chuẩn 3 cỡ (trẻ/nữ/nam) và vòng cổ chuẩn để lắp đầu Tripo",
+    "Chưa dựng Tripo, chưa tách khe, chưa gắn xương",
+    "Mục C (giáp Lý–Trần, hậu phi Lý–Trần, màu phẩm Lê sơ) chờ tài liệu: Đại Việt Cổ Phong 2024, Dệt nên triều đại 2018"
+   ]
+  }
+ ]
+}
